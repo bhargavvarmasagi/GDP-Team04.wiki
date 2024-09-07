@@ -1,4 +1,4 @@
-                                                 * Maryville Grocery Delivery App*
+                                              ** Maryville Grocery Delivery App**
 
 **Project Summary** :- The Maryville Grocery Delivery App aims to make it easier for Maryville locals to get groceries. The software simplifies the grocery purchasing process, improving convenience and access to fresh food, by providing a user-friendly environment for browsing nearby stores, placing orders, and scheduling delivery.<br/>
 
