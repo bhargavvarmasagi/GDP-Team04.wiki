@@ -6,8 +6,8 @@ Location: classroom<br>
 Present Members:
  
 [ Bhargav Varma ] -  Project manager<br>
-[ Praneeth Shanigaram ] - Developer<br>
-[ Varsha Pusupati ] - Product Owner<br>
+[ Praneeth Shanigaram ] - Front-End Developer<br>
+[ Varsha Pusupati ] - Back-End Developer<br>
 [ Akanksha Mamidiga ] - Tester<br>
 [ Padma sri Garikimukku ] - Business Analyst<br>
 [Mark Chai] - Client/Advisor
