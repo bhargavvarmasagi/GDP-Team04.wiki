@@ -1,0 +1,45 @@
+Maryville Grocery Delivery App - Meeting Minutes
+Date: 9/4/2024
+Time: 9:15 am
+Location: classroom
+ 
+Present Members:
+ 
+[ Bhargav Varma ] -  Project manager
+[ Praneeth Shanigaram ] - Developer
+[ Varsha Pusupati ] - Product Owner
+[ Akanksha Mamidiga ] - Tester
+[ Padma sri Garikimukku ] - Business Analyst
+[Mark Chai] - Client/Advisor
+ 
+Agenda:
+ 
+Discuss about functional and non-functional requirement engineering.
+About roles and responsibilities.
+References should kept in order according to Resources collected.
+Plan the next client presentation.
+ 
+Discussion:
+ 
+Questions & Answers:
+ 
+Question 1 (asked by Professor): "How have you distributed roles within the team, and how do these roles contribute to the requirements engineering process?"
+Answer (provided by [Member 2 - Developer]): "We’ve designated a product owner to oversee stakeholder requirements, developers to build the functionality, and a business analyst to make sure that both functional and non-functional requirements are properly documented and aligned with the client’s expectations."
+ 
+Question 2 (asked by Professor): "How will you ensure the definitions of functional and non-functional requirements reflect the client's updated needs?"
+Answer (provided by [Member 1 - Project manager]): "We’re revising the definitions of both functional and non-functional requirements to align with the client's new specifications. We’ll ensure they are adaptable by maintaining close collaboration with the client, regularly revisiting these definitions as the project evolves to incorporate any further feedback or changes."
+ 
+Question 3 (asked by Professor): "Have you looked into using references to establish best practices in requirements engineering?"
+Answer (provided by [Member 4 - Tester]): "Yes, we will cite key references such as Requirements Engineering: From System Goals to UML Models to Software Specifications by Van Lamsweerde (2009) to guide our approach."
+ 
+ 
+Action Items:
+ 
+Action 1: [Bhargav] to complete the development of the real-time order tracking feature and present a demonstration in the next meeting.
+Action 2: [Praneeth] ensure proper citations and references in the project documentation, following the professor’s feedback.
+Action 3: [Padma sri] to refine and update the functional and non-functional requirements documentation for the Maryville Grocery Delivery App.
+Next Meeting:
+ 
+Date: 9/13/2024
+Time: 9:30 am
+Location: classroom
