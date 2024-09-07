@@ -1,7 +1,7 @@
-Maryville Grocery Delivery App - Meeting Minutes
-Date: 9/4/2024
-Time: 9:15 am
-Location: classroom
+Maryville Grocery Delivery App - Meeting Minutes<br>
+Date: 9/4/2024<br>
+Time: 9:15 am<br>
+Location: classroom<br>
  
 Present Members:
  
@@ -40,6 +40,6 @@ Action 2: [Praneeth] ensure proper citations and references in the project docum
 Action 3: [Padma sri] to refine and update the functional and non-functional requirements documentation for the Maryville Grocery Delivery App.<br>
 Next Meeting:
  
-Date: 9/13/2024
-Time: 9:30 am
-Location: classroom
+Date: 9/13/2024<br>
+Time: 9:30 am<br>
+Location: classroom<br>
