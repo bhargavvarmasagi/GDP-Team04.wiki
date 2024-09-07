@@ -5,11 +5,11 @@ Location: classroom<br>
  
 Present Members:
  
-[ Bhargav Varma ] -  Project manager
-[ Praneeth Shanigaram ] - Developer
-[ Varsha Pusupati ] - Product Owner
-[ Akanksha Mamidiga ] - Tester
-[ Padma sri Garikimukku ] - Business Analyst
+[ Bhargav Varma ] -  Project manager<br>
+[ Praneeth Shanigaram ] - Developer<br>
+[ Varsha Pusupati ] - Product Owner<br>
+[ Akanksha Mamidiga ] - Tester<br>
+[ Padma sri Garikimukku ] - Business Analyst<br>
 [Mark Chai] - Client/Advisor
  
 Agenda:
