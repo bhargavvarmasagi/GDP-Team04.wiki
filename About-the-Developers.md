@@ -11,7 +11,7 @@ I have a strong background in hybrid cloud environments, particularly with AWS, 
 3. **Praneeth Shanigaram**<br/>
 Username:- spraneeth28<br/>
 GitHub Link:- https://github.com/spraneeth28<br/>
-I have an extensive background in machine learning and CyberSecurity, and I am proficient in Python, C, and Java. I am interested to learn more about backend development and to extend my skills in cybersecurity.
+I have an thorough background in machine learning and CyberSecurity, and I am proficient in Python, C, and Java. I am interested to learn more about backend development and to extend my skills in cybersecurity.
 
 4. **Varsha Pusapati**<br/>
 Username:- Varsha Pusapati<br/>
