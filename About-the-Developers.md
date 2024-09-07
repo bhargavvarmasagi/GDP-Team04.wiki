@@ -18,3 +18,8 @@ Username:- Varsha Pusapati<br/>
 GitHub Link:- https://github.com/pusapativarsha
 I specialize in front-end web development, with a strong foundation in HTML, CSS, JavaScript, and frameworks like React for creating interactive and responsive user interfaces. While my primary strength lies in front-end technologies, I have basic experience with back-end tools like Node.js, allowing me to integrate APIs and ensure seamless interaction between the front-end and back-end.
 
+5. **PadmaSri Garikimukku**<br/>
+Username:- Padmasri2101<br/>
+GitHub Link:- https://github.com/Padmasri2101
+I specialize in data analysis, with skills in Excel, Python, and SQL for data manipulation and visualization. I extract insights from data, create reports, and use tools like Matplotlib and Pandas to drive informed decisions. I'm passionate about using data to improve processes and business strategies.
+
