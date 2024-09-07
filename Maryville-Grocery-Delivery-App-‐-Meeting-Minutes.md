@@ -14,10 +14,10 @@ Present Members:
  
 Agenda:
  
-Discuss about functional and non-functional requirement engineering.
-About roles and responsibilities.
-References should kept in order according to Resources collected.
-Plan the next client presentation.
+Discuss about functional and non-functional requirement engineering.<br>
+About roles and responsibilities.<br>
+References should kept in order according to Resources collected.<br>
+Plan the next client presentation.<br>
  
 Discussion:
  
@@ -35,9 +35,9 @@ Answer (provided by [Member 4 - Tester]): "Yes, we will cite key references such
  
 Action Items:
  
-Action 1: [Bhargav] to complete the development of the real-time order tracking feature and present a demonstration in the next meeting.
-Action 2: [Praneeth] ensure proper citations and references in the project documentation, following the professor’s feedback.
-Action 3: [Padma sri] to refine and update the functional and non-functional requirements documentation for the Maryville Grocery Delivery App.
+Action 1: [Bhargav] to complete the development of the real-time order tracking feature and present a demonstration in the next meeting.<br>
+Action 2: [Praneeth] ensure proper citations and references in the project documentation, following the professor’s feedback.<br>
+Action 3: [Padma sri] to refine and update the functional and non-functional requirements documentation for the Maryville Grocery Delivery App.<br>
 Next Meeting:
  
 Date: 9/13/2024
