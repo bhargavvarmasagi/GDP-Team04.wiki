@@ -1,5 +1,5 @@
 Maryville Grocery Delivery App - Meeting Minutes<br>
-Date: 9/4/2024<br>
+Date: 9/6/2024<br>
 Time: 9:15 am<br>
 Location: classroom<br>
  
