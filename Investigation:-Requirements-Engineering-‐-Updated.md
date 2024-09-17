@@ -1,6 +1,6 @@
-                           **Investigation: Requirements Engineering**
+                                       *Investigation: Requirements Engineering*
 
-                                                      **Group – 04**
+                                                      *Group – 04*
 **1. What is Requirements Engineering?**
 Requirements Engineering is the process of figuring out what a system or software needs to do. It involves talking to the people who will use or benefit from the software (called stakeholders), writing down their needs, and making sure that everyone understands what is required before the actual development starts. This helps reduce misunderstandings and ensures the final product does what it’s supposed to.
 
