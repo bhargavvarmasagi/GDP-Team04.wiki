@@ -18,7 +18,7 @@ The system SHALL permit users to post reviews and ratings for stores and items.<
 7.Relational Database:<br>
 The system SHALL build a relational database to handle and maintain every information about items, orders, and clients.<br>
 
-The system SHOULD:
+The system SHOULD:<br>
 8. Location-Based Support:<br>
 The system SHOULD make advantage of location-based services to provide appropriate delivery time forecasts depending on the user's present location.<br>
 9.Messages to Delivery Staff:<br>
