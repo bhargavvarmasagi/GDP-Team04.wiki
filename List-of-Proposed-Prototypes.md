@@ -43,7 +43,6 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
 	1. Add and view reviews for individual products<br>
 	2. 1-5 star rating system<br>
 
-
 6.	**Basic Admin Dashboard for Inventory Management**<br>
 	**Description:** A basic prototype for the admin to manage product listings. This will allow adding, editing, and removing products from 
         the catalog.<br>
@@ -51,6 +50,7 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
 	1. Add new products
 	2. Edit product details (name, price, description)
 	3. Remove products
+
 7.	**API Integration for Product Data**<br>
 	**Description:** Integration of external APIs to fetch product data, like product details and availability from an external database or 
         supplier.<br>
@@ -58,7 +58,7 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
 	1. Fetch product information from third-party APIs<br>
 	2. Display external supplier inventory in the app catalog<br>
 
- **Conclusion**<br>
+    **Conclusion**<br>
        This list outlines the key prototypes we aim to deliver by the end of the semester. The prototypes will form the foundation of the app, 
        ensuring that we enter the next phase of the project with a strong start. Each prototype will be documented in detail with a focus on 
        usability and functionality.<br>
