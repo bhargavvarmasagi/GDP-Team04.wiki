@@ -1,9 +1,9 @@
 **Maryville Grocery Delivery App - Prototype List**
 
-**Overview** <br/>
+**Overview :** <br/>
 This document serves as a roadmap for the Maryville Grocery Delivery App prototypes to be developed by the end of this semester. Each prototype will focus on a key functional or non-functional aspect of the app, ensuring we cover the most critical features while laying a solid foundation for future iterations. This list has been curated based on feedback from our mentor and the scope of the project.<br/>
 
-**Prototypes**<br>
+**Prototypes :**<br>
 1.	**User Registration and Authentication**<br>
         **Description:** A simple prototype enabling users to sign up and 
         log in to the app using email and password<br>
@@ -58,7 +58,7 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
 	1. Fetch product information from third-party APIs<br>
 	2. Display external supplier inventory in the app catalog<br>
 
-   **Conclusion**<br>
+   **Conclusion :**<br>
        This list outlines the key prototypes we aim to deliver by the end of the semester. The prototypes will form the foundation of the app, 
        ensuring that we enter the next phase of the project with a strong start. Each prototype will be documented in detail with a focus on 
        usability and functionality.<br>
