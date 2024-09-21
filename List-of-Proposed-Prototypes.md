@@ -58,7 +58,7 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
 	1. Fetch product information from third-party APIs<br>
 	2. Display external supplier inventory in the app catalog<br>
 
-       **Conclusion**<br>
+ **Conclusion**<br>
        This list outlines the key prototypes we aim to deliver by the end of the semester. The prototypes will form the foundation of the app, 
        ensuring that we enter the next phase of the project with a strong start. Each prototype will be documented in detail with a focus on 
        usability and functionality.<br>
