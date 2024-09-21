@@ -5,36 +5,36 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
 
 **Prototypes**<br>
 1.	**User Registration and Authentication**<br>
-      o	Description: A simple prototype enabling users to sign up and <br>
+        **Description:** A simple prototype enabling users to sign up and <br>
         log in to the app using email and password<br>
-      o	Features:<br>
+        **Features:**<br>
 	1.User sign-up form<br>
 	2.User authentication (Login/Logout)<br>
 	3.Password recovery (basic implementation)<br>
 2.	**Store Catalog with Search & Filters**<br>
-      o	Description: A functional prototype displaying a list of <br>
+        **Description:** A functional prototype displaying a list of <br>
         available products in the store. Users can search for products <br>
         and apply filters (e.g., by category or price range)<br>
-      o	Features:<br>
+        **Features:**<br>
 	1.Product listings with images, prices, and descriptions<br>
 	2.Search bar for product search<br>
 	3.Filter options (category, price, etc.)<br>
 3.	**Add to Cart and Checkout Flow**
-      o	Description: Users will be able to add items to their cart, view 
+        **Description:** Users will be able to add items to their cart, view 
         their cart, and proceed to a simple checkout process.<br>
-      o	Features:<br>
+        **Features:**<br>
 	1.Add products to cart<br>
 	2.View cart summary<br>
 	3.Checkout button (without payment processing in this version)<br>
 4.	**Order Tracking Interface**<br>
-      o	Description: A prototype that allows users to view their order <br>
+        **Description:** A prototype that allows users to view their order <br>
         status and track the delivery progress in real time.<br>
-      o	Features:<br>
+        **Features:**<br>
 	1.Order status updates (Pending, In Progress, Delivered)<br>
 	2.Basic location-base`d tracking with static map view<br>
 5.	**Customer Reviews & Ratings**<br>
-      o	Description: Users will be able to leave reviews and ratings on <br>
+        **Description:** Users will be able to leave reviews and ratings on <br>
         products they’ve purchased.<br>
-      o	Features:<br>
+        **Features:**<br>
 	1.Add and view reviews for individual products<br>
 	2.1-5 star rating system<br>
