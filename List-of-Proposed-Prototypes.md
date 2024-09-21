@@ -11,6 +11,7 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
 	1. User sign-up form<br>
 	2. User authentication (Login/Logout)<br>
 	3. Password recovery (basic implementation)<br>
+
 2.	**Store Catalog with Search & Filters**<br>
         **Description:** A functional prototype displaying a list of 
         available products in the store. Users can search for products 
@@ -19,6 +20,7 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
 	1. Product listings with images, prices, and descriptions<br>
 	2. Search bar for product search<br>
 	3. Filter options (category, price, etc.)<br>
+
 3.	**Add to Cart and Checkout Flow**<br>
         **Description:** Users will be able to add items to their cart, view 
         their cart, and proceed to a simple checkout process.<br>
@@ -26,12 +28,14 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
 	1. Add products to cart<br>
 	2. View cart summary<br>
 	3. Checkout button (without payment processing in this version)<br>
+
 4.	**Order Tracking Interface**<br>
         **Description:** A prototype that allows users to view their order 
         status and track the delivery progress in real time.<br>
         **Features:**<br>
 	1. Order status updates (Pending, In Progress, Delivered)<br>
 	2. Basic location-base`d tracking with static map view<br>
+
 5.	**Customer Reviews & Ratings**<br>
         **Description:** Users will be able to leave reviews and ratings on 
         products they’ve purchased.<br>
