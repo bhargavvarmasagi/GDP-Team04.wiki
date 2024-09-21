@@ -7,14 +7,14 @@ Goal: The user wants to browse products in different categories.<br>
 Initial Conditions:<br>
 • The user has opened the app and is on the homepage.<br>
 • There is an inventory system connection between the app and the store.<br>
-Scenario:
-1. User chooses a store.<br>
-2. User clicks on the "Browse by Category" option.<br>
-3. System displays a list of product categories.<br>
-4. User selects a category (e.g., Fruits).<br>
-5. System retrieves and displays products from the selected category.<br>
-6. User views the products with images, costs, and descriptions.<br>
-7. User can add products to their cart.<br>
+Scenario:<br>
+1.User chooses a store.<br>
+2.User clicks on the "Browse by Category" option.<br>
+3.System displays a list of product categories.<br>
+4.User selects a category (e.g., Fruits).<br>
+5.System retrieves and displays products from the selected category.<br>
+6.User views the products with images, costs, and descriptions.<br>
+7.User can add products to their cart.<br>
 Expected Result: A list of products in the chosen category, along with details such as cost and description.<br>
 Outcome: The user can add the products they like to their cart.<br>
 
