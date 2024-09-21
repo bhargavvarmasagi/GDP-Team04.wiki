@@ -7,7 +7,7 @@ Goal: The user wants to browse products in different categories.<br>
 Initial Conditions:<br>
 • The user has opened the app and is on the homepage.<br>
 • There is an inventory system connection between the app and the store.<br>
-Scenario:<br>
+Scenario:
 1. User chooses a store.<br>
 2. User clicks on the "Browse by Category" option.<br>
 3. System displays a list of product categories.<br>
