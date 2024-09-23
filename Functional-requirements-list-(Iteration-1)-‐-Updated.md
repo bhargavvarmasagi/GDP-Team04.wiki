@@ -23,21 +23,21 @@ The system SHALL present users with a record of previous orders, displaying key 
 The system SHALL enable users to save products to a wishlist for later reference or purchase.<br>
 
 The system SHOULD:<br>
-8.Location-Based Support:<br>
+10.Location-Based Support:<br>
 The system SHOULD make advantage of location-based services to provide appropriate delivery time forecasts depending on the user's present location.<br>
-9.Messages to Delivery Staff:<br>
+11.Messages to Delivery Staff:<br>
 The system SHOULD send detailed instructions for shipment to delivery staff and let them know when an order is ready for pickup.<br>
-10.Various Delivery Choices:<br>
+12.Various Delivery Choices:<br>
 The system SHOULD offer a variety of delivery alternatives for users to select from, such as same-day and next-day delivery.<br>
 
 The system MAY:<br>
-11. Product and Store Suggestions:<br>
+13. Product and Store Suggestions:<br>
 The system MAY suggest products and stores depending on the customer's previous orders and interests.<br>
-12. Saved Payment Options:<br>
+14. Saved Payment Options:<br>
 The system MAY allow customers to save payment methods to use in future transactions.<br>
-13. Notifications of Store Supplies:<br>
+15. Notifications of Store Supplies:<br>
 The system MAY Notify customers when the goods that are currently out of stock become available.<br>
-14. The integration of Third Parties:<br>
+16. The integration of Third Parties:<br>
 The system MAY connect with outside applications to provide grocery recommendations based on user behavior.<br>
 
 
