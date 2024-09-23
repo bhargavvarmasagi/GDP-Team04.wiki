@@ -17,9 +17,13 @@ The system SHALL alert users regarding their order status (confirmed, shipped, i
 The system SHALL permit users to post reviews and ratings for stores and items.<br>
 7.Relational Database:<br>
 The system SHALL build a relational database to handle and maintain every information about items, orders, and clients.<br>
+8.Order History: <br>
+The system SHALL present users with a record of previous orders, displaying key information such as purchased items, order date, and the total amount spent.
+9.Product Wishlist: <br>
+The system SHALL enable users to save products to a wishlist for later reference or purchase.<br>
 
 The system SHOULD:<br>
-8. Location-Based Support:<br>
+8.Location-Based Support:<br>
 The system SHOULD make advantage of location-based services to provide appropriate delivery time forecasts depending on the user's present location.<br>
 9.Messages to Delivery Staff:<br>
 The system SHOULD send detailed instructions for shipment to delivery staff and let them know when an order is ready for pickup.<br>
