@@ -18,7 +18,7 @@ The system SHALL permit users to post reviews and ratings for stores and items.<
 7.Relational Database:<br>
 The system SHALL build a relational database to handle and maintain every information about items, orders, and clients.<br>
 8.Order History: <br>
-The system SHALL present users with a record of previous orders, displaying key information such as purchased items, order date, and the total amount spent.
+The system SHALL present users with a record of previous orders, displaying key information such as purchased items, order date, and the total amount spent.<br>
 9.Product Wishlist: <br>
 The system SHALL enable users to save products to a wishlist for later reference or purchase.<br>
 
