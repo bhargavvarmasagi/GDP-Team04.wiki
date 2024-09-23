@@ -5,7 +5,7 @@ Link to Problem Statement:- https://github.com/bhargavvarmasagi/Maryville-Grocer
 Link to the Project Charter (Iterarion 1) :- https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Project-Charter-(Iteration-1)<br/>
 Link to the Functional Requirements List (Iteration 1): https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Functional-Requirements-List-(Iteration-1) <br>
 Link to Meeting Minutes II :- https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Client-Meeting-Minutes-(II) <br>
-Link to Functional Requirements list(Iteration 1) - Updated: https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Functional-requirements-list-(Iteration-1)-%E2%80%90-Updated<br>
 Link to Investigation : Requirements Engineering - Updated : https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Investigation:-Requirements-Engineering-%E2%80%90-Updated <br>
 Link to Use Cases: https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Use-Cases <br>
-Link to List of Proposed Prototypes: https://github.com/bhargavvarmasagi/GDP-Team04/wiki/List-of-Proposed-Prototypes 
+Link to List of Proposed Prototypes: https://github.com/bhargavvarmasagi/GDP-Team04/wiki/List-of-Proposed-Prototypes <br>
+Link to Functional Requirements List (Iteration 2): https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-requirements-list-(Iteration-2)
