@@ -37,21 +37,21 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
         3. Secure storage of payment details.<br>
         4. Option for Cash on Delivery (COD).<br>
 
-4.	**Order Tracking Interface**<br>
+5.	**Order Tracking Interface**<br>
         **Description:** A prototype that allows users to view their order 
         status and track the delivery progress in real time.<br>
         **Features:**<br>
 	1. Order status updates (Pending, In Progress, Delivered)<br>
 	2. Basic location-base`d tracking with static map view<br>
 
-5.	**Customer Reviews & Ratings**<br>
+6.	**Customer Reviews & Ratings**<br>
         **Description:** Users will be able to leave reviews and ratings on 
         products they’ve purchased.<br>
         **Features:**<br>
 	1. Add and view reviews for individual products<br>
 	2. 1-5 star rating system<br>
 
-6.	**Basic Admin Dashboard for Inventory Management**<br>
+7.	**Basic Admin Dashboard for Inventory Management**<br>
 	**Description:** A basic prototype for the admin to manage product listings. This will allow adding, editing, and removing products from 
         the catalog.<br>
        	**Features:**<br>
@@ -59,7 +59,7 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
 	2. Edit product details (name, price, description)
 	3. Remove products
 
-7.	**API Integration for Product Data**<br>
+8.	**API Integration for Product Data**<br>
 	**Description:** Integration of external APIs to fetch product data, like product details and availability from an external database or 
         supplier.<br>
 	**Features:**<br>
