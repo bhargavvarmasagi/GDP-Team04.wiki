@@ -28,14 +28,14 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
 	1. Add products to cart<br>
 	2. View cart summary<br>
 	3. Checkout button <br>
+4. **Manage Payment Methods**  
+   **Description:** Users can add, update, or remove payment methods.  
+   **Features:**  
+   1. Add new payment methods (credit/debit cards).  
+   2. Edit or remove existing payment methods.  
+   3. Secure storage of payment details.  
+   4. Option for Cash on Delivery (COD).
 
-4.     // **Manage Payment Methods**<br>
-        **Description:** Users can add, update, or remove payment methods.<br>
-        **Features:**<br>
-        1. Add new payment methods (credit/debit cards).<br>
-        2. Edit or remove existing payment methods.<br>
-        3. Secure storage of payment details.<br>
-        4. Option for Cash on Delivery (COD).<br> //
 
 5.	**Order Tracking Interface**<br>
         **Description:** A prototype that allows users to view their order 
