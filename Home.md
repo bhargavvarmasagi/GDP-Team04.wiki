@@ -8,5 +8,5 @@ Link to Meeting Minutes II :- https://github.com/bhargavvarmasagi/Maryville-Groc
 Link to Investigation : Requirements Engineering - Updated : https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Investigation:-Requirements-Engineering-%E2%80%90-Updated <br>
 Link to Use Cases: https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Use-Cases <br>
 Link to List of Proposed Prototypes: https://github.com/bhargavvarmasagi/GDP-Team04/wiki/List-of-Proposed-Prototypes <br>
-Link to Functional Requirements List (Iteration 2): https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-requirements-list-(Iteration-2)
-Link to Updated List of Proposed Prototypes : https://github.com/bhargavvarmasagi/GDP-Team04/wiki/List-of-Proposed-Prototypes-(Updated) 
+Link to Functional Requirements List (Iteration 2): https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-requirements-list-(Iteration-2)<br>
+Link to Updated List of Proposed Prototypes : https://github.com/bhargavvarmasagi/GDP-Team04/wiki/List-of-Proposed-Prototypes-(Updated)<br>
