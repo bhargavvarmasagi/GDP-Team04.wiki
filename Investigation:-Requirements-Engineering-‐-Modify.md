@@ -27,12 +27,12 @@ Project Manager: The person who makes sure the project stays on track, on time, 
 QA Engineer: The person who tests the system to make sure it works as expected and meets the requirements.[3]
 
 **5. Roles in the Above Two Questions and Who Fills Them In your group, these roles might be filled by the following people:**<br>
-Project Manager: Venkata Srinivasa Bhargav Varma Sagi
-Front end developer: Praneeth Shanigaram
-Back end developer: Varsha Pusupati
-Tester: Akanksha Mamidaga
-Business Analyst: Padma Sri Garikimukku
-Client: Mark Chai
+Project Manager: Venkata Srinivasa Bhargav Varma Sagi<br>
+Front end developer: Praneeth Shanigaram<br>
+Back end developer: Varsha Pusupati<br>
+Tester: Akanksha Mamidaga<br>
+Business Analyst: Padma Sri Garikimukku<br>
+Client: Mark Chai<br>
 
 **6. Define Functional Requirement**<br>
 A functional requirement describes the actions, behaviors, and tasks that a system should carry out in order to achieve its goals. It outlines how a user and the system interact, with a particular attention on inputs, processes, and outputs. These specifications are essential for directing the process of development and making sure that the system achieves its goals. [4]
