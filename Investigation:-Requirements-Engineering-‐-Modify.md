@@ -71,9 +71,9 @@ Are there any specific features you can’t live without?<br>
 What are the software changes will you do in the future?<br>
 
 References :<br>
-1.Lucia, Andrea De, and Abdallah Qusef. (2010). “Requirements Engineering in Agile Software Development.” Joursisnal of Emerging Technologies in Web Intelligence 2 (3). https://doi.org/10.4304/jetwi.2.3.212-220.<br>
-2.Pandey, S., Pokharel, S. and Hassan, R. (2018) Towards “Cyber-Physical Requirement Engineering Elicitation Tool Support.” 2018 World Automation Congress (WAC), Stevenson, WA, 1-5.https://doi.org/10.23919/WAC.2018.8430399 <br>
+1.Lucia, Andrea De, and Abdallah Qusef. (2010). “Requirements Engineering in Agile Software Development.” _Joursisnal of Emerging Technologies in Web Intelligence 2 (3)_.https://doi.org/10.4304/jetwi.2.3.212-220.<br>
+2.Pandey, S., Pokharel, S. and Hassan, R. (2018) Towards “Cyber-Physical Requirement Engineering Elicitation Tool Support.” _2018 World Automation Congress (WAC), Stevenson, WA, 1-5_.https://doi.org/10.23919/WAC.2018.8430399 <br>
 3.Van Lamsweerde, A. (2009). “Requirements Engineering: From System Goals to UML Models to Software Specifications.” Wiley. https://www.academia.edu/33019629/Requirements_Engineering_From_System_Goals_to_UML_Models_to_Software_Specifications_Fundamentals_of_RE_Chapter_4_Requirements_Specification_and_Documentation<br>
 4.Chung, L., Nixon, B.A., Yu, E. and Mylopoulos, J. (2012) “Nonfunctional Requirements in Software Engineering”.https://www.academia.edu/62009607/Non_functional_requirements_in_software_engineering <br>
-5.Zowghi, D., & Coulin, C. (2005). “Requirements Elicitation: A Survey of Techniques.” In Advances in Requirements Engineering, 1-20. https://doi.org/10.1007/978-1-4020-3642-4_1 
+5.Zowghi, D., & Coulin, C. (2005). “Requirements Elicitation: A Survey of Techniques.” _In Advances in Requirements Engineering, 1-20_. https://doi.org/10.1007/978-1-4020-3642-4_1 
 
