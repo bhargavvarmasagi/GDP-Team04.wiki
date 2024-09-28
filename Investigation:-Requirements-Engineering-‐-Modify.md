@@ -51,21 +51,29 @@ Diagrams: Visual representations, like flowcharts or use case diagrams, showing 
 Requirements elicitation is just a common way of saying “gathering requirements.” It involves talking to the client, users, and stakeholders to figure out what the software needs to do. Through efficient requirement documentation, validation, and priority setting, it guarantees that the finished system satisfies customer requirements and goals of the project.
 
 **10. What Are the Sequence of Steps During Requirements Elicitation? Which Step is Potentially the Hardest?**<br>
-Here are the steps for gathering requirements:
-Identify stakeholders: Find out who will use the system and who will give input.
-Collect information: Ask questions, interview stakeholders, or observe how they currently do things.
-Document the requirements: Write down everything you gathered so that everyone can understand it.
-Validate the requirements: Make sure the requirements are correct and possible to achieve.
-The hardest step is often Collecting information because stakeholders might not always know exactly what they want, or they might have different opinions.
+Here are the steps for gathering requirements:<br>
+Identify stakeholders: Find out who will use the system and who will give input.<br>
+Collect information: Ask questions, interview stakeholders, or observe how they currently do things.<br>
+Document the requirements: Write down everything you gathered so that everyone can understand it.<br>
+Validate the requirements: Make sure the requirements are correct and possible to achieve.<br>
+The hardest step is often Collecting information because stakeholders might not always know exactly what they want, or they might have different opinions.<br>
 
 **11. Key Things to Identify When Working with the Client. What Kinds of Questions Should You Ask?**<br>
-When meeting with the client, it’s important to figure out:
-The goals: What do they want to achieve with this project?
-The key features: What are the most important things the system needs to do?
-User expectations: How do they expect the system to behave?
-Any limitations: Are there any constraints, like time, budget, or existing systems that need to be considered?
-Questions to ask might include:
-What’s the main problem you want to solve?
-Who will use this system, and what do they need?
-Are there any specific features you can’t live without?
-What are the software changes will you do in the future?
+When meeting with the client, it’s important to figure out:<br>
+The goals: What do they want to achieve with this project?<br>
+The key features: What are the most important things the system needs to do?<br>
+User expectations: How do they expect the system to behave?<br>
+Any limitations: Are there any constraints, like time, budget, or existing systems that need to be considered?<br>
+Questions to ask might include:<br>
+What’s the main problem you want to solve?<br>
+Who will use this system, and what do they need?<br>
+Are there any specific features you can’t live without?<br>
+What are the software changes will you do in the future?<br>
+
+References :<br>
+1.Lucia, Andrea De, and Abdallah Qusef. (2010). “Requirements Engineering in Agile Software Development.” Joursisnal of Emerging Technologies in Web Intelligence 2 (3). https://doi.org/10.4304/jetwi.2.3.212-220.<br>
+2.Pandey, S., Pokharel, S. and Hassan, R. (2018) Towards “Cyber-Physical Requirement Engineering Elicitation Tool Support.” 2018 World Automation Congress (WAC), Stevenson, WA, 1-5.https://doi.org/10.23919/WAC.2018.8430399 <br>
+3.Van Lamsweerde, A. (2009). “Requirements Engineering: From System Goals to UML Models to Software Specifications.” Wiley. https://www.academia.edu/33019629/Requirements_Engineering_From_System_Goals_to_UML_Models_to_Software_Specifications_Fundamentals_of_RE_Chapter_4_Requirements_Specification_and_Documentation<br>
+4.Chung, L., Nixon, B.A., Yu, E. and Mylopoulos, J. (2012) “Nonfunctional Requirements in Software Engineering”.https://www.academia.edu/62009607/Non_functional_requirements_in_software_engineering <br>
+5.Zowghi, D., & Coulin, C. (2005). “Requirements Elicitation: A Survey of Techniques.” In Advances in Requirements Engineering, 1-20. https://doi.org/10.1007/978-1-4020-3642-4_1 
+
