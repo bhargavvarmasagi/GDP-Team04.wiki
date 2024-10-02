@@ -10,7 +10,7 @@
 | Functional Requirements List (Iteration 1)          | [Functional Requirements List (Iteration 1)](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Functional-Requirements-List-(Iteration-1)) |
 | Meeting Minutes II                                  | [Meeting Minutes II](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Client-Meeting-Minutes-(II))    |
 | Investigation: Requirements Engineering - Updated   | [Investigation: Requirements Engineering - Updated](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Investigation:-Requirements-Engineering-%E2%80%90-Updated) |
-| Use Cases                                           | [Use Cases](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Use-Cases)                                              |
+| Use Cases(Iteration 1)                              | [Use Cases(Iteration 1)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Use-Cases)                                              |
 | List of Proposed Prototypes                         | [List of Proposed Prototypes](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/List-of-Proposed-Prototypes)           |
 | Functional Requirements List (Iteration 2)          | [Functional Requirements List (Iteration 2)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-requirements-list-(Iteration-2)) |
 | Updated List of Proposed Prototypes                 | [Proposed Prototypes - Updated](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/List-of-Proposed-Prototypes-(Updated)) |
