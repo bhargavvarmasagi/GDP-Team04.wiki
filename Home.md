@@ -1,6 +1,6 @@
 | **Wiki Page**                                         | **Link**                                                                                                                |
 |-----------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| About the Developers                                | [About The Developers Page](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/About-the-Developers)    |
+| About the Developers                                | [About The Developers](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/About-the-Developers)    |
 | Meeting Minutes I                                   | [Meeting Minutes I](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Maryville-Grocery-Delivery-App-%E2%80%90-Meeting-Minutes)  |
 | Problem Statement                                   | [Problem Statement](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Problem-Statement)               |
 | Project Charter (Iteration 1)                       | [Project Charter (Iteration 1)](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Project-Charter-(Iteration-1)) |
