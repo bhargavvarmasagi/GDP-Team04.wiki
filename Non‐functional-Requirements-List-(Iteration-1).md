@@ -9,3 +9,8 @@
 **2. Security**
 - **Data Encryption:** Personal and order data must be encrypted using *AES-256* both during transmission and at rest to protect sensitive information.
 - **Authentication & Access Control:** The system must implement *role-based access control* to ensure that only authorized personnel can access sensitive feature.
+
+**3. Availability**
+- **System Uptime:** The system should maintain an availability of *99.9*, ensuring it is operational during critical times such as peak grocery shopping hours.
+- **Redundancy:** There should be redundancy for critical components, including payment processing and order tracking, to avoid service interruptions.
+- **Backup and Recovery:** The system should automatically back up all essential data every hour, and recovery time after a failure should not exceed *30 minutes*.
