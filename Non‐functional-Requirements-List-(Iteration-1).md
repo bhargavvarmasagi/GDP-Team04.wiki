@@ -1,6 +1,6 @@
 # Non-Functional Requirements for Maryville Grocery Delivery Management System
 
-# 1. Performance
+## 1. Performance
 
 ### 1.1 Order Processing Speed
 - The system should process and confirm customer orders within **3 seconds** to avoid manual entry delays.
