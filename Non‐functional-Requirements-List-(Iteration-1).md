@@ -8,8 +8,6 @@
 ### 1.2 Real-Time Updates
 - The system should provide delivery status updates to both customers and management within **1 second** of receiving new information (e.g., order placement, out for delivery).
 
----
-
 ## 2. Security
 
 ### 2.1 Data Encryption
@@ -17,8 +15,6 @@
 
 ### 2.2 Authentication
 - The system must implement **role-based access controls** to ensure that only authorized users can access specific parts of the system (e.g., delivery staff, admin, customers).
-
----
 
 ## 3. Availability
 
