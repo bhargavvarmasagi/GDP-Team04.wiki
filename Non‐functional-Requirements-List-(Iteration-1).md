@@ -1,4 +1,4 @@
-*Non-Functional Requirements for Maryville Grocery Delivery App*
+**Non-Functional Requirements for Maryville Grocery Delivery App**
 
 *1. Performance*
 - *Order Processing Speed:* Orders should be processed within *2-3 seconds* to ensure a seamless user experience, including verifying inventory availability through store API integrations.
