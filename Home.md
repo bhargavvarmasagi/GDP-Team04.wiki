@@ -15,4 +15,4 @@
 | Functional Requirements List (Iteration 2)          | [Functional Requirements List (Iteration 2)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-requirements-list-(Iteration-2)) |
 | Updated List of Proposed Prototypes                 | [Proposed Prototypes - Updated](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/List-of-Proposed-Prototypes-(Updated)) |
 | Use Cases (Iteration 2)                             | [Use Cases (Iteration 2)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Use-Cases-(Iteration-2)) |
-|Non-functional Requirements List (Iteration 1)       | [Non-functional Requirements List (Iteration 1)] (https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-1) |
+|Non-functional Requirements List (Iteration 1)       | [Non-functional Requirements List (Iteration 1)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-1) |
