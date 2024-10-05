@@ -137,5 +137,5 @@ Scenario:<br>
 Expected Result: Messages are sent to the user at each stage of the order process.<br>
 Outcome: The user gets live updates about their order status.
 
-![Alt text]("C:\Users\S554822\Downloads")
+![Alt text]("C:\Users\S554822\Downloads\Use Case Diagram.drawio (1)")
 
