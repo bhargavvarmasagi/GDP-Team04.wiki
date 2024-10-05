@@ -137,5 +137,7 @@ Scenario:<br>
 Expected Result: Messages are sent to the user at each stage of the order process.<br>
 Outcome: The user gets live updates about their order status.
 
+Use Case Diagram:- 
+
 ![Alt text](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/usecasediagram.png)
 
