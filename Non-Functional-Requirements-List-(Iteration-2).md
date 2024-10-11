@@ -4,7 +4,7 @@
 - **Order Processing Speed:** Orders should be processed within 2-3 seconds to ensure a seamless user experience, including verifying inventory availability through store API integrations.
 - **Search and Filtering:** The product catalog search and filtering functionality should return results to enhance usability.
 - **Load Balancing:** The system should support load balancing during peak ordering times, with no more than a 5% drop in response time even during high traffic periods.
-- **API Response Time:** Integrated APIs should respond and to avoid delays in order placement.
+- **API Response Time:**  Integrated APIs should respond within an acceptable time frame to avoid delays in order placement and ensure a smooth user experience.
 
 **2. Security**
 - **Data Encryption:** Personal and order data must be encrypted using **AES-256** both during transmission and at rest to protect sensitive information.
