@@ -20,7 +20,7 @@ o Deliveries<br>
 o Reviews<br>
 o Payments<br>
 
-![Alt text](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Data%20Management%20ER.drawio.png)
+![Alt text](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/UpdatedER.drawio.png)
 
 3.Data Security:<br>
 Initial plans for securing data include:<br>
