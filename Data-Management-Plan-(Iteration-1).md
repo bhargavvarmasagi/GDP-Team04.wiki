@@ -1,5 +1,5 @@
 1.Summary of Data to Store:<br>
-The data to be stored for the Maryville Grocery Delivery App includes the following fields. These represent an overview of the system's key components and are presented in a way accessible to non-technical readers:
+The data to be stored for the Maryville Grocery Delivery App includes the following fields. These represent an overview of the system's key components and are presented in a way accessible to non-technical readers:<br>
 o User Information: Name, address, email, phone number, payment methods (encrypted), and login credentials.<br>
 o Order Details: Order ID, product details (item name, quantity, price), order total, and delivery address.
 o Product Catalog: Product ID, name, description, price, availability status, and images.<br>
