@@ -12,8 +12,9 @@ o Real-time Tracking Data: GPS updates for delivery personnel every 10 seconds.<
 2.ER Diagram:<br>
 The ER Diagram (Entity-Relationship Diagram) visually represents the relationships between the different entities mentioned above (Users, Orders, Products, Stores, Deliveries, and Reviews). It helps the client understand how data is interconnected within the system. This diagram will also serve as a foundation for implementing the database schema.<br>
 Key Entities:<br>
-o Users<br>
+o Customers<br>
 o Orders<br>
+o OrderItems<br>
 o Products<br>
 o Stores<br>
 o Deliveries<br>
