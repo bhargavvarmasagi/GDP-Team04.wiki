@@ -21,7 +21,7 @@ o Deliveries<br>
 o Reviews<br>
 o Payments<br>
 
-![Alt text](https://github.com/bhargavvarmasagi/GDP-Team04/commit/fb4dc9b67835013c22358dd768a9e9e22a2bf7f3)
+![Alt text](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Er%20Iteration%20Data%202.png)
 
 3.Data Security:<br>
 Initial plans for securing data include:<br>
