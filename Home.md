@@ -19,5 +19,5 @@
 |Non-functional Requirements List (Iteration 2)       |  [Non-functional Requirements List (Iteration 2)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Non-Functional-Requirements-List-(Iteration-2)) |
 |Data Management Plan (Iteration 1)                   |  [Data Management Plan (Iteration 1)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Data-Management-Plan-(Iteration-1)) |
 |Data Management Plan (Iteration 2)                   |  [Data Management Plan (Iteration 2)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Data-Management-Plan-(Iteration-2)) |
-|Seed Data                                            | [Seed Data](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Data-Management-Plan-(Iteration-2)) |
+|Seed Data                                            | [Seed Data](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Seed-Data) |
 
