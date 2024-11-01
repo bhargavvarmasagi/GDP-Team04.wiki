@@ -1,5 +1,4 @@
 ### Instructions for Loading Seed Data
-Wiki Page Link: - <br>
 1. Use the Database Management System (DBMS) Interface: Log into your database management system using a graphical user interface like MySQL Workbench or a command-line interface like MySQL Command Line Client.<br>
 
 2. Create a New Database: If you haven’t already created a database for the Maryville Grocery Delivery App, you can create it with the following command:<br>
