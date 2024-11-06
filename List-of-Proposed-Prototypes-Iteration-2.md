@@ -27,10 +27,9 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
         **Features:**<br>
 	1. Add products to cart<br>
 	2. View cart summary<br>
-	3. Checkout button with basic payment processing functionality.
-        4. Payment options (e.g., credit card, saved payment methods)
-        5. Basic PCI compliance simulation for secure payment. 
-  <br>
+	3. Checkout button with basic payment processing functionality.<br>
+        4. Payment options (e.g., credit card, saved payment methods)<br>
+        5. Basic PCI compliance simulation for secure payment.<br>
 
 4.	**Order Tracking Interface**<br>
         **Description:** A prototype that allows users to view their order 
