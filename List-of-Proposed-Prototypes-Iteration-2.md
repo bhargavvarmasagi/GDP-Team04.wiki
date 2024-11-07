@@ -8,9 +8,9 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
 1.**User Registration and Authentication**<br>
 **Description:** A simple prototype enabling users to sign up and log in to the app using email and password<br>
 **Features:**<br>
-1.User sign-up form<br>
-2.User authentication (Login/Logout)<br>
-3.Password recovery (basic implementation)<br>
+1. User sign-up form<br>
+2. User authentication (Login/Logout)<br>
+3. Password recovery (basic implementation)<br>
 
 2.**Store Catalog with Search & Filters**<br>
 **Description:** A functional prototype displaying a list of available products in the store. Users can search for products and apply filters (e.g., by category or price range)<br>
