@@ -14,7 +14,7 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
 
 2.**Store Catalog with Search & Filters**<br>
 **Description:** A functional prototype displaying a list of available products in the store. Users can search for products and apply filters (e.g., by category or price range)<br>
-Features:
+**Features:**<br>
 1.Product listings with images, prices, and descriptions<br>
 2.Search bar for product search<br>
 3.Filter options (category, price, etc.)<br>
