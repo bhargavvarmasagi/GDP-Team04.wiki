@@ -20,7 +20,7 @@ This document serves as a roadmap for the Maryville Grocery Delivery App prototy
 3. Filter options (category, price, etc.)<br>
 
 3.**Add to Cart, Online Ordering and Checkout Flow**<br>
-**Description:** Users will be able to add items to their cart, view their cart summary, and proceed through a checkout process with payment options.<br>
+**Description:** This prototype supports the entire online ordering process, from selecting items to making a secure payment. Users can add items to their cart, view a summary, and proceed through a simplified checkout with basic payment processing. This sets up an easy and user-friendly shopping experience.<br>
 **Features:**<br>
 1. Add products to cart<br>
 2. View cart summary<br>
