@@ -1,5 +1,5 @@
 Challenge:- 
-**The current grocery delivery management system at Maryville is ineffective since it mostly relies on labor-intensive manual methods which can go wrong and cause delays. Order administration, tracking, communication and customer satisfaction are all severely hampered by this method.<br>**
+The current grocery delivery management system at Maryville is ineffective since it mostly relies on labor-intensive manual methods which can go wrong and cause delays. Order administration, tracking, communication and customer satisfaction are all severely hampered by this method.<br>
 
 Errors can occur when orders are taken and recorded manually. These errors can include missing orders, inaccurate order details, and lost information. In addition to having a negative effect on the accuracy of the service, this also makes the order management procedure sluggish, which negatively impacts client satisfaction.<br>
 
