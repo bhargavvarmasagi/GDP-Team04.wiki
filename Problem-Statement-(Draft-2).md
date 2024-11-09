@@ -8,3 +8,8 @@ Lack of a centralized system makes it hard for delivery staff to coordinate and 
 Customers and management are not able to view the status of deliveries due to the lack of real-time monitoring. While the administration finds it hard to give accurate updates, this lack of transparency forces customers to place continuous follow-up calls to know about the status of their orders. Customers and the company alike become irritated with the delays in communication and tracking.<br>
 
 The current approach relies on follow-up calls made during consecutive orders or after the delivery, with no systematic means of gathering and analyzing customer feedback. This unstructured, and belated approach to feedback collection results in missed chances for enhancement and endless problems that could have been resolved sooner. The inconsistent feedback management further degrades the general quality of the offered service.
+
+Keeping a current product catalog with pictures, descriptions, and search capabilities is difficult with a manual system. Customers may encounter outdated or inaccurate inventory information, or they may have trouble finding certain items, which might result in order cancellations and unhappy customers.
+ 
+It is simple for out-of-stock items to appear as available when inventory is updated manually, which might result in order cancellations and upset clients. It is essential to connect with store inventory systems in real-time to guarantee correct stock information and avoid misunderstandings.
+ 
