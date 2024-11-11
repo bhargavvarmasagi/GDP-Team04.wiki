@@ -1,3 +1,4 @@
 ## Use Cases : [Use Cases(Iteration 2)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Use-Cases-(Iteration-2))
+## Functional Requirements : [Functional Requirements (Iteration 2)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-requirements-list-(Iteration-2))
 
 
