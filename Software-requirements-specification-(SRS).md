@@ -1,1 +1,1 @@
-# [Problem Statement](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Problem-Statement)
+# [Project Information](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Project-Information)
