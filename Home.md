@@ -22,4 +22,6 @@
 |Seed Data                                            | [Seed Data](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Seed-Data) |
 |List of Proposed Prototypes (Iteration 2)            | [List of Proposed Prototypes (Iteration 2)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/List-of-Proposed-Prototypes-Iteration-2) |
 | Problem Statement (Draft 2)                         | [Problem Statement (Draft 2)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Problem-Statement-(Draft-2))       |
+| Software requirements specification (SRS)           | [Software requirements specification (SRS)
+](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Software-requirements-specification-(SRS))       |
 
