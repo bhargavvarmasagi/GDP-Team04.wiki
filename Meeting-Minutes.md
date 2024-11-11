@@ -1,0 +1,2 @@
+## [Meeting Minutes I](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Maryville-Grocery-Delivery-App-%E2%80%90-Meeting-Minutes)
+## [Meeting Minutes II](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Client-Meeting-Minutes-(II))
