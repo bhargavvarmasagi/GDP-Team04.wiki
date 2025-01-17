@@ -24,7 +24,7 @@ GitHub Link:- https://github.com/Padmasri2101 <br/>
 I specialize in data analysis, with skills in Excel, Python, and SQL for data manipulation and visualization. I extract insights from data, create reports, and used tools like Matplotlib and Pandas to drive informed decisions. I'm passionate about using data to improve processes and business strategies.
 
 6. **Manichandra Kuntala**<br/>
-Username :- Manichandra900
+Username :- Manichandra900<br/>
 GitHub Link:- https://github.com/MANICHANDRA900<br/>
 I have a  understanding of Java, C, HTML, CSS, and JavaScript for web development and software projects. I'm familiar with cloud computing using Microsoft Azure and have worked with MySQL and MongoDB for database management. I am continuously looking to improve my knowledge of complex topics and stay informed with the latest technologies.
  
