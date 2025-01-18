@@ -14,5 +14,6 @@
 | Varsha Pusapati | <ul><li>Assist with backend integration for the login and signup pages.</li><li>Verify correct integration of login/signup pages with backend functionality.</li></ul> | <ul><li>Assist with backend integration for the login and signup pages.</li></ul> |
 | Venkata Srinivasa Bhargav Varma Sagi | <ul><li>Continue styling improvements for the signup page.</li><li>Ensure responsiveness and accessibility.</li></ul> | <ul><li>Test the responsiveness of the signup page.</li><li>Perform accessibility testing.</li></ul> |
 | Akanksha Mamidiga | <ul><li>Continue styling improvements for the login page.</li><li>Ensure responsiveness and accessibility.</li></ul> | <ul><li>Test the responsiveness of the login page.</li><li>Perform accessibility testing.</li></ul> |
+| Padma Sri Garikimukku | <ul><li>Complete JavaScript functions for handling form submissions (with backend integration).</li><li>Add client-side validation to the forms.</li><li>Create error/success messages for form submissions.</li></ul> | <ul><li>Verify that form submissions are handled correctly with mock responses.</li><li>Test client-side validation.</li></ul> |
 
 
