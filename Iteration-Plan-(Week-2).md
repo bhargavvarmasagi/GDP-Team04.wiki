@@ -15,5 +15,6 @@
 | Venkata Srinivasa Bhargav Varma Sagi | <ul><li>Continue styling improvements for the signup page.</li><li>Ensure responsiveness and accessibility.</li></ul> | <ul><li>Test the responsiveness of the signup page.</li><li>Perform accessibility testing.</li></ul> |
 | Akanksha Mamidiga | <ul><li>Continue styling improvements for the login page.</li><li>Ensure responsiveness and accessibility.</li></ul> | <ul><li>Test the responsiveness of the login page.</li><li>Perform accessibility testing.</li></ul> |
 | Padma Sri Garikimukku | <ul><li>Complete JavaScript functions for handling form submissions (with backend integration).</li><li>Add client-side validation to the forms.</li><li>Create error/success messages for form submissions.</li></ul> | <ul><li>Verify that form submissions are handled correctly with mock responses.</li><li>Test client-side validation.</li></ul> |
+| Praneeth Shanigaram | <ul><li>Set up backend functionality for form submissions (signup and login).</li><li>Establish database connection for user data storage.</li></ul> | <ul><li>Test database connection.</li><li>Test backend functionality with sample data for login/signup.</li></ul> |
 
 
