@@ -24,5 +24,6 @@
 | Problem Statement (Draft 2)                         | [Problem Statement (Draft 2)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Problem-Statement-(Draft-2))       |
 | Software requirements specification (SRS)           | [Software requirements specification (SRS)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Software-requirements-specification-(SRS)) |
 | Functional Requirements List - Final                | [Functional Requirements List - Final](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-Requirements-List-%E2%80%90-Final-%E2%80%90-Group-4) |
-| Iteration Plan (Week 2)                | [Iteration Plan (Week 2)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-Requirements-List-%E2%80%90-Final-%E2%80%90-Group-4) |
+| Iteration Plan (Week 2)                | [Iteration Plan (Week 2)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Iteration-Plan-(Week-2)
+) |
 
