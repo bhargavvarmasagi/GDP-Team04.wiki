@@ -17,4 +17,12 @@
 | Padma Sri Garikimukku | <ul><li>Complete JavaScript functions for handling form submissions (with backend integration).</li><li>Add client-side validation to the forms.</li><li>Create error/success messages for form submissions.</li></ul> | <ul><li>Verify that form submissions are handled correctly with mock responses.</li><li>Test client-side validation.</li></ul> |
 | Praneeth Shanigaram | <ul><li>Set up backend functionality for form submissions (signup and login).</li><li>Establish database connection for user data storage.</li></ul> | <ul><li>Test database connection.</li><li>Test backend functionality with sample data for login/signup.</li></ul> |
 
+## Concrete plan
+1) Demonstrate login and signup page functionality with backend integration using valid and invalid data.
+2) Show responsive login and signup pages, ensuring accessibility.
+3) Test form submission with mock backend responses, including validations and error handling.
+4) Display backend form handling and database integration for user registration and login.
+
+
+
 
