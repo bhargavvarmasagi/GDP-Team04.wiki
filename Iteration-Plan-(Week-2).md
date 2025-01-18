@@ -11,7 +11,6 @@
 ## Task Assignments
 | Student   | Task | Verification |
 | -------- | ------- | ------- |
-| Varsha Pusapati | <ol><li>item1</li><li>item2</li></ol>
- | Verify backend functionality works by testing user login and signup with stored data.|
+| Varsha Pusapati | <ul><li>item1</li><li>item2</li></ul> | Verify backend functionality works by testing user login and signup with stored data.|
 
 
