@@ -11,6 +11,6 @@
 ## Task Assignments
 | Student   | Task | Verification |
 | -------- | ------- | ------- |
-| Varsha Pusapati | <ul><li>item1</li><li>item2</li></ul> | Verify backend functionality works by testing user login and signup with stored data.|
+| Varsha Pusapati | <ul><li>Assist with backend integration for the login and signup pages.</li><li>Verify correct integration of login/signup pages with backend functionality.</li></ul> | <ul><li>Assist with backend integration for the login and signup pages.</li></ul> |
 
 
