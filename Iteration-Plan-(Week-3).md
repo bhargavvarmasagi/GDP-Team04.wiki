@@ -13,12 +13,9 @@
 |Akanksha Mamidiga | <ul><li>Complete JavaScript functions for handling form submissions (with backend integration).</li><li>Add client-side validation to the forms.</li><li>Create error/success messages for form submissions.</li></ul> | <ul><li>Verify that form submissions are handled correctly with mock responses.</li><li>Test client-side validation.</li></ul> |
 |Varsha Pusapati | <ul><li>Design and implement SQL queries for product management (CRUD operations).</li>|<li>Ensure optimized database queries for performance.</li></ul>|
 | Padmasri Garikimukku | <ul><li>Build and test backend routes and controller functions to connect the database to the frontend.|</li><li>Set up validations and error handling for backend logic.</li></ul> |
+
 ## Concrete plan
-Concrete Plan
-1.Dashboards:
-Show the working User and Admin dashboards with responsive design and backend data integration.
-2.Product Management:
-Demonstrate adding, editing, and deleting products using the admin interface with proper validations.
-3.Backend and Database:
-Test and verify backend routes, controller functions, and SQL queries for product management.
+1) Show the working User and Admin dashboards with responsive design and backend data integration.
+2) Demonstrate adding, editing, and deleting products using the admin interface with proper validations.
+3) Test and verify backend routes, controller functions, and SQL queries for product management.
 
