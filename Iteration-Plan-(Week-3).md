@@ -8,7 +8,7 @@
 | Student   | Task | Verification |
 | -------- | ------- | ------- |
 |Venkata Srinivasa Bhargav Varma Sagi | 
-<ul><li>Design and develop the User dashboard frontend.</li><li>Ensure responsive design and usability.</li><li>Verify integration with backend APIs.</li></ul> |
+|<ul><li>Design and develop the User dashboard frontend.</li><li>Ensure responsive design and usability.|</li><li>Verify integration with backend APIs.</li></ul> |
 |Manichandra Kuntala  |
 <ul><li>Design and develop the Admin dashboard frontend.</li><li>Focus on adding administrative tools and stats visualization.</li></ul>|
 |Praneeth Shanigaram |
