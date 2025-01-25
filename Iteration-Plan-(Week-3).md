@@ -7,12 +7,12 @@
 ## Task Assignments
 | Student   | Task | Verification |
 | -------- | ------- | ------- |
-|Venkata Srinivasa Bhargav Varma Sagi|<ul><li>Design and develop the User dashboard frontend.</li><li>Ensure responsive design and usability.|</li><li>Test both dashboards for responsiveness and functionality.</li></ul> |
-|Manichandra Kuntala | <ul><li>Design and develop the Admin dashboard frontend.</li><li>Focus on adding administrative tools and stats visualization.</li>|<li>Verify integration with backend APIs</li></ul>|
-|Praneeth Shanigaram |<ul><li>Develop the add/edit/delete product functionality frontend.</li><li>Focus on UI/UX design for product management.</li>|<li>Test all product management features to ensure they work as intended.</li></ul>
-|Akanksha Mamidiga | <ul><li>Complete JavaScript functions for handling form submissions (with backend integration).</li><li>Add client-side validation to the forms.</li><li>Create error/success messages for form submissions.</li></ul> | <ul><li>Verify that form submissions are handled correctly with mock responses.</li><li>Test client-side validation.</li></ul> |
+|Venkata Srinivasa Bhargav Varma Sagi|<ul><li>Oversee the design and development of User and Admin dashboards..</li><li>Ensure responsive design and usability.|</li><li>Verify both dashboards for responsiveness and functionality.</li></ul> |
+|Manichandra Kuntala | <ul><li>Handle backend routes and controller functions for Admin dashboard features.</li><li>Focus on adding administrative tools and stats visualization.</li>|<li>Verify integration with backend APIs</li></ul>|
+|Praneeth Shanigaram |<ul><li>Design and Develop the add/edit/delete product functionality frontend.</li><li>Focus on UI/UX design for product management.</li>|<li>Verify all product management features to ensure they work as intended.</li></ul>
+|Akanksha Mamidiga | <ul><li>Test the backend routes, controller functions, and APIs for product management features.</li><li>Test both dashboards for responsiveness and functionality.</li><li>Create error/success messages for form submissions.</li></ul> | <ul><li>Verify that form submissions are handled correctly with mock responses.</li><li>Test client-side validation.</li></ul> |
 |Varsha Pusapati | <ul><li>Design and implement SQL queries for product management (CRUD operations).</li>|<li>Ensure optimized database queries for performance.</li></ul>|
-| Padmasri Garikimukku | <ul><li>Build and test backend routes and controller functions to connect the database to the frontend.|</li><li>Set up validations and error handling for backend logic.</li></ul> |
+| Padmasri Garikimukku | <ul><li>Gather and analyze requirements for the dashboards and product management features.|</li><li>Validate the alignment of the project deliverables with stakeholder expectations.</li></ul> |
 
 ## Concrete plan
 1) Show the working User and Admin dashboards with responsive design and backend data integration.
