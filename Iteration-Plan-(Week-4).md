@@ -12,7 +12,7 @@
 ## Task Assignments
 | Student   | Task | Verification |
 | -------- | ------- | ------- |
-| Praneeth Shanigaram | <ul><li>Design and implement the product catalog frontend. Add search and filtering options for users.</li><li>Ensure product catalog UI is aligned with overall website design.</li></ul> | <ul><li>Verify search and filter functionality by ensuring results match the user’s input criteria.</li></ul> |
+| Praneeth Shanigaram | <ul><li>Design and implement the product catalog frontend. Add search and filtering options for users.</li><li>Ensure product catalog UI is aligned with overall website design.</li></ul> | Verify search and filter functionality by ensuring results match the user’s input criteria. |
 | Padma Sri Garikimukku | <ul><li>Work on UI components for product display and filtering. Ensure seamless integration with backend APIs.</li><li>Implement responsive design for the product display pages.</li></ul> | <ul><li>Verify UI components by checking their functionality with the backend data and ensuring proper display and filtering.</li></ul> |
 | Varsha Pusapati | <ul><li>Develop backend routes and controller functions to fetch product data for users. </li><li>Implement API for personalized product recommendations.</li></ul> | <ul><li>Verify data retrieval by checking if the correct product data is returned for user queries.</li></ul> |
 | Manichandra Kuntala | <ul><li>Write SQL queries to retrieve product data for users. Optimize queries for efficient search and filtering.</li></ul> | <ul><li>Check the performance of SQL queries under load to ensure optimal performance.</li></ul> |
