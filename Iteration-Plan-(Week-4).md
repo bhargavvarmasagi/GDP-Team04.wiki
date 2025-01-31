@@ -1,10 +1,8 @@
 ## Previous Week's Uncompleted Tasks
 | Task   | Reason for Incompletion |
 | -------- | ------- |
-|<ul><li>Develop the User Dashboard with features like viewing the product catalog and searching/filtering products.</li><li>Implement the frontend layout and ensure a responsive design.
-</li></ul> | <ul><li>Still working on the admin dashboard, which is taking more time than expected.
-</li><li>Delay in finalizing the admin dashboard layout, affecting the progress of the user dashboard design.
-</li></ul> |
+|<ul><li>Develop the User Dashboard with features like viewing the product catalog and searching/filtering products.</li><li>Implement the frontend layout and ensure a responsive design.</li></ul> | <ul><li>Still working on the admin dashboard, which is taking more time than expected.
+</li><li>Delay in finalizing the admin dashboard layout, affecting the progress of the user dashboard design.</li></ul> |
 
 ## Tasks Moved to This Week
 1. Develop the User Dashboard with features like viewing the product catalog and searching/filtering products.
