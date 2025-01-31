@@ -1,4 +1,4 @@
-| **Welcome to GDP-Team04 Wiki Pages** | 
+| **GDP-Team04 Wiki Pages** | 
 |-----------------------------------------------------|
 
 | **Wiki Page**                                         | **Link**                                                                                                                |
