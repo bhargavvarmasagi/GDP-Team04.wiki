@@ -12,7 +12,7 @@
 ## Task Assignments
 | Student   | Task | Verification |
 | -------- | ------- | ------- |
-| Praneeth Shanigaram | <ul><li>Create and build the user interface for the cart that allows you to add and delete products. </li><li>Ensure a smooth User Dashboard connection. </li></ul> |  |Verify that the cart UI functions correctly and items are added/removed without any errors.
+| Praneeth Shanigaram | <ul><li>Create and build the user interface for the cart that allows you to add and delete products. </li><li>Ensure a smooth User Dashboard connection. </li></ul> | Verify that the cart UI functions correctly and items are added/removed without any errors. |
 | Padma Sri Garikimukku | <ul><li>Verify that item details (name, price, and quantity) are displayed correctly and that the cart user interface is responsive. </li><li>Connect the cart user interface to the backend data. </li></ul> | Verify the add to cart UI for responsiveness and correct display of item data. |
 | Varsha Pusapati | <ul><li>Create backend APIs to add, remove, and update items in a cart. </li><li>Set logic in place for handling cart data and retrieving it for users. </li></ul> | Use example data for various cart actions to verify all API endpoints. |
 | Manichandra Kuntala | <ul><li>Create and modify SQL queries to manage cart data (add, edit, and remove). </li><li>Make sure that data retrieval for cart operations is effective. </li></ul> | To ensure accuracy and performance, verify SQL queries while they are loaded. |
