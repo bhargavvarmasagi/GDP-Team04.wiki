@@ -12,12 +12,12 @@
 ## Task Assignments
 | Student   | Task | Verification |
 | -------- | ------- | ------- |
-| Praneeth Shanigaram | <ul><li>Design and implement the product catalog frontend. Add search and filtering options for users.</li><li>Ensure product catalog UI is aligned with overall website design.</li></ul> | Verify search and filter functionality by ensuring results match the user’s input criteria. |
-| Padma Sri Garikimukku | <ul><li>Work on UI components for product display and filtering. Ensure seamless integration with backend APIs.</li><li>Implement responsive design for the product display pages.</li></ul> | Verify UI components by checking their functionality with the backend data and ensuring proper display and filtering. |
-| Varsha Pusapati | <ul><li>Develop backend routes and controller functions to fetch product data for users. </li><li>Implement API for personalized product recommendations.</li></ul> | Verify data retrieval by checking if the correct product data is returned for user queries. |
-| Manichandra Kuntala | <ul><li>Write SQL queries to retrieve product data for users. Optimize queries for efficient search and filtering.</li></ul> | Check the performance of SQL queries under load to ensure optimal performance. |
-| Akanksha Mamidiga | <ul><li>Test overall functionality and usability of the User Dashboard.</li><li>Implement automated testing for the User Dashboard to ensure consistent functionality across updates.</li></ul> | Verify user experience with automated tests to ensure consistent functionality after updates. |
-| Venkata Srinivasa Bhargav Varma Sagi | <ul><li>Coordinate and review the overall progress of the User Dashboard development. </li><li>Ensure smooth integration of frontend and backend components.</li></ul> | Verify progress through regular team check-ins and ensure alignment with the project plan. |
+| Praneeth Shanigaram | <ul><li>Create and build the user interface for the cart that allows you to add and delete products. </li><li>Ensure a smooth User Dashboard connection. </li></ul> |  |Verify that the cart UI functions correctly and items are added/removed without any errors.
+| Padma Sri Garikimukku | <ul><li>Verify that item details (name, price, and quantity) are displayed correctly and that the cart user interface is responsive. </li><li>Connect the cart user interface to the backend data. </li></ul> | Verify the add to cart UI for responsiveness and correct display of item data. |
+| Varsha Pusapati | <ul><li>Create backend APIs to add, remove, and update items in a cart. </li><li>Set logic in place for handling cart data and retrieving it for users. </li></ul> | Use example data for various cart actions to verify all API endpoints. |
+| Manichandra Kuntala | <ul><li>Create and modify SQL queries to manage cart data (add, edit, and remove). </li><li>Make sure that data retrieval for cart operations is effective. </li></ul> | To ensure accuracy and performance, verify SQL queries while they are loaded. |
+| Akanksha Mamidiga | <ul><li>Complete the admin dashboard's final testing. </li><li>To guarantee complete functionality, find any remaining errors and fix them. </li></ul> | Use automated testing to validate the Admin Dashboard and report any issues that occur. |
+| Venkata Srinivasa Bhargav Varma Sagi | <ul><li>Coordinate the implementation of the Add to Cart feature.</li><li>Manage the cart's backend and frontend integration. </li></ul> | Regularly review progress and make sure data flow and integration are correct. |
 
 ## Concrete plan
 1. Complete the user dashboard and test the admin dashboard.
