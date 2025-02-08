@@ -1,13 +1,13 @@
 ## Previous Week's Uncompleted Tasks
 | Task   | Reason for Incompletion |
 | -------- | ------- |
-|<ul><li>Develop the User Dashboard with features like viewing the product catalog and searching/filtering products.</li><li>Implement the frontend layout and ensure a responsive design.</li></ul> | <ul><li>Still working on the admin dashboard, which is taking more time than expected.</li><li>Delay in finalizing the admin dashboard layout, affecting the progress of the user dashboard design.</li></ul> |
+|<ul><li>Implement filtering functionality in the User Dashboard.</li><li>Execute the front-end design and make sure it is responsive</li></ul> | <ul><li>Integration issues between frontend and backend delayed progress.</li><li>Mostly completed with only minor responsiveness adjustments still needed.</li></ul> |
 
 ## Tasks Moved to This Week
-1. Develop the User Dashboard with features like viewing the product catalog and searching/filtering products.
-2. Implement the frontend layout and ensure a responsive design.
-3. Create backend routes and controller functions to fetch and display user-specific product recommendations.
-4. Write SQL queries to retrieve and manage user-related product data.
+1. Finalize the Admin Dashboard and complete testing.
+2. Start putting the Add to Cart feature into use.
+3. Create the cart user interface and integrate it with user dashboard.
+4. Write SQL queries and backend APIs to control cart operations (item addition, deletion, and updating).
 
 ## Task Assignments
 | Student   | Task | Verification |
@@ -20,10 +20,11 @@
 | Venkata Srinivasa Bhargav Varma Sagi | <ul><li>Coordinate and review the overall progress of the User Dashboard development. </li><li>Ensure smooth integration of frontend and backend components.</li></ul> | Verify progress through regular team check-ins and ensure alignment with the project plan. |
 
 ## Concrete plan
-1. Complete the admin dashboard to enable User Dashboard development.
-2. Integrate frontend and backend for smooth data flow and functionality.
-3. Develop UI components and ensure they align with backend APIs.
-4. Write and optimize SQL queries for efficient product data retrieval.
+1. Complete the user dashboard and test the admin dashboard.
+2. Focus on creating and including the Add to Cart function.
+3. Make backend APIs and SQL queries as efficient as possible for cart operations.
+4. Verify that the cart feature's user interface is responsive and that data flows properly.
+
 
 
 
