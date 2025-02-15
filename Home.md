@@ -1,5 +1,4 @@
-<table width="70%">
-| **GDP-Team04 Wiki Pages** | 
+| *GDP-Team04 Wiki Pages* | 
 |-----------------------------------------------------|
 
 ## [About The Developers](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/About-the-Developers)    
