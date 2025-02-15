@@ -1,8 +1,8 @@
 | **GDP-Team04 Wiki Pages** | 
 |-----------------------------------------------------|
 
-### [About The Developers](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/About-the-Developers)    
-### [Meeting Minutes I](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Maryville-Grocery-Delivery-App-%E2%80%90-Meeting-Minutes)  
+## [About The Developers](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/About-the-Developers)    
+## [Meeting Minutes I](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Maryville-Grocery-Delivery-App-%E2%80%90-Meeting-Minutes)  
 ### [Problem Statement](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Problem-Statement)               
 ## [Project Charter (Iteration 1)](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Project-Charter-(Iteration-1)) 
 ## [Functional Requirements List (Iteration 1)](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/Functional-Requirements-List-(Iteration-1)) 
