@@ -19,7 +19,7 @@
 | Venkata Srinivasa Bhargav Varma Sagi | <ul><li>Manage the integration of the frontend and backend for the creation of orders.</li><li>Make sure the data flows easily between the history, order, and cart. </li></ul> | Monitor progress, review logs, and make sure orders are processed smoothly. |
 
 ## Concrete plan
-1.Finish the backend API validation and integrate the cart.</li>
-2.Implement order creation with proper backend processing.</li>
-3.Create a filter-based order history retrieval system.</li>
-4.Verify backend API testing and address any issues that are found.</li>
+1. Finish the backend API validation and integrate the cart.
+2. Implement order creation with proper backend processing.
+3. Create a filter-based order history retrieval system.
+4. Verify backend API testing and address any issues that are found.
