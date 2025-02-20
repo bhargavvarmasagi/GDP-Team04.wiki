@@ -1,4 +1,4 @@
-| **GDP-Team Four Wiki Pages** | 
+| **GDP ***Team Four*** Wiki Pages** | 
 |-----------------------------------------------------|
 
 ## [About The Developers](https://github.com/bhargavvarmasagi/Maryville-Grocery-Delivery/wiki/About-the-Developers)    
