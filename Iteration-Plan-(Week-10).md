@@ -18,7 +18,7 @@
 | Venkata Srinivasa Bhargav Varma Sagi | <ul><li>Work on frontend-backend integration for store selection.</li><li>Ensure that store selection modifies product listings and that orders are appropriately handled while following to shop-specific restrictions.</li></ul> | Review logs, monitor API requests, and validate smooth data synchronization across store selection and product browsing.|
 
 ## Concrete plan
-1.Finalize review and rating functionality, including filtering and sorting.
-2.Implement and integrate store selection with product browsing.
-3.Ensure products are filtered based on the selected store.
-4.Modify order placement to enforce store-specific purchases.
+1.Finalize review and rating functionality, including filtering and sorting. 
+2.Implement and integrate store selection with product browsing. 
+3.Ensure products are filtered based on the selected store. 
+4.Modify order placement to enforce store-specific purchases. 
