@@ -10,7 +10,7 @@
 ## Task Assignments
 | Student   | Task | Verification |
 | -------- | ------- | ------- |
-| Praneeth Shanigaram | <ul><li> Develop the user interface for choosing a store before browsing the products in it. /li><li>Ensure that the user interface modifies product listings according to the store that is selected.</li></ul> | Verify store selection UI is responsive and updates product listings accordingly.|
+| Praneeth Shanigaram | <ul><li> Develop the user interface for choosing a store before browsing the products in it. </li><li>Ensure that the user interface modifies product listings according to the store that is selected.</li></ul> | Verify store selection UI is responsive and updates product listings accordingly.|
 | Padma Sri Garikimukku | <ul><li>To display product listings particular to a store, implement frontend components.</li><li>Provide filtering choices so consumers can see products by store.</li></ul> | Ensure filtering logic works correctly based on the selected store.|
 | Varsha Pusapati | <ul><li>Create backend APIs to link products to stores and manage stores.</li><li>Use validation to make sure that every product has a minimum of one store assigned to it.</li></ul> | Verify API responses for correct store-product mapping.|
 | Manichandra Kuntala | <ul><li>Create SQL schema modifications for effective store-product relationship management.</li><li>Optimize queries to obtain product listings unique to a store more quickly.</li></ul> |Verify database queries to ensure fast retrieval of store-based product listings.|
