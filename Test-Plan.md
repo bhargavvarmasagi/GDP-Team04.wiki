@@ -91,18 +91,18 @@ For each functional requirement, the following will be created:
 ## Login and Signup Tests
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
-| FR 1.1 | Navigate to Login page | UI (Selenium) | Padma |Yes |
-| FR 1.1 | Enter Email & Password | UI (Selenium) | Akanksha |Yes |
-| FR 1.1 | Click Submit | UI (Selenium) | Varsha |Yes |
-| FR 1.2 | Enter Email & Password with incorrect details| UI (Selenium) | Akanksha |Yes |
-| FR 1.2 | Click submit with incorrect details| UI (Selenium) | Mani Chandra |Yes |
-| FR 1.3 | Navigate to Signup page| UI (Selenium) | Padma |Yes |
-| FR 1.3 | Enter valid inputs | UI (Selenium) | Bhargav |Yes |
-| FR 1.3 | Click submit| UI (Selenium) | Akanksha |Yes |
-| FR 1.4 | Enter invalid email format | UI (Selenium) | Varsha |Yes |
-| FR 1.4 | Enter mismatched passwords| UI (Selenium) | Akanksha |Yes |
-| FR 1.4 | Submit with missing required fields| UI (Selenium) | Bhargav |Yes |
-| FR 1.4 | Click submit| UI (Selenium) | Akanksha |Yes |
+| FR 1.1 | Navigate to Login page | UI | Padma |Yes |
+| FR 1.1 | Enter Email & Password | UI | Akanksha |Yes |
+| FR 1.1 | Click Submit | UI | Varsha |Yes |
+| FR 1.2 | Enter Email & Password with incorrect details| UI | Akanksha |Yes |
+| FR 1.2 | Click submit with incorrect details| UI | Mani Chandra |Yes |
+| FR 1.3 | Navigate to Signup page| UI | Padma |Yes |
+| FR 1.3 | Enter valid inputs | UI | Bhargav |Yes |
+| FR 1.3 | Click submit| UI | Akanksha |Yes |
+| FR 1.4 | Enter invalid email format | UI | Varsha |Yes |
+| FR 1.4 | Enter mismatched passwords| UI | Akanksha |Yes |
+| FR 1.4 | Submit with missing required fields| UI | Bhargav |Yes |
+| FR 1.4 | Click submit| UI | Akanksha |Yes |
 
 ## Test the Admin Login Functionality
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
