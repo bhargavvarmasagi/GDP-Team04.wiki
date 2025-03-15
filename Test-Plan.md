@@ -70,19 +70,19 @@ The testing strategy for the Maryville Grocery Delivery Website is outlined in t
 
 For each functional requirement, the following will be created:  
 
-#Test Cases
+# Test Cases
   - General cases: Validate typical user actions like browsing products, placing orders, and making payments. 
   - Error cases: Test handling of invalid inputs, such as incorrect login credentials or incomplete order details. 
   - Edge cases: Check system behavior with large product catalogs, high order volumes, and maximum payment amounts.
  
-#How It Will Be Tested
+# How It Will Be Tested
   - The testing process will include UI testing using the following tools:
   - Selenium framework/tool for UI testing: Automate browser testing for front-end validation.
   - Selenium-webdriver: Automate user interactions with the grocery website.
   - Selenium-webdriver/chrome: Run UI tests on the Chrome browser.
   - Chromedriver: Execute Selenium tests in the Chrome browser environment.
   
-#Pass/Fail Criteria
+# Pass/Fail Criteria
   - A UI test passes if the interface elements function correctly, display properly, and respond as expected to user interactions, including valid and 
     invalid inputs.
 
