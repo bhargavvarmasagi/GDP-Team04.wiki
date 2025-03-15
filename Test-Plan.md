@@ -16,9 +16,9 @@ The testing strategy for the Maryville Grocery Delivery Website is outlined in t
 - The focus of testing will be on security, functionality, and a consistent user experience across various devices. 
 
 ## References  
-- [Project Charter] (https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Project-Charter-(Iteration-1)) 
-- [Functional Requirements] (https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-Requirements-List-%E2%80%90-Final-%E2%80%90-Group-4) 
-- [Use Cases](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Use-Cases-(Iteration-2))
+- [Project Charter](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Project-Charter-(Iteration-1)) 
+- [Functional Requirements](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-Requirements-List-%E2%80%90-Final-%E2%80%90-Group-4) 
+
 
 ## Features  
 
