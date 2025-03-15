@@ -70,25 +70,25 @@ The testing strategy for the Maryville Grocery Delivery Website is outlined in t
 
 For each functional requirement, the following will be created:  
 
-- *Test Cases*:  
-  - *General cases*: Validate typical user actions like browsing products, placing orders, and making payments. 
-  - *Error cases*: Test handling of invalid inputs, such as incorrect login credentials or incomplete order details. 
-  - *Edge cases*: Check system behavior with large product catalogs, high order volumes, and maximum payment amounts.
+- #Test Cases:  
+  - General cases: Validate typical user actions like browsing products, placing orders, and making payments. 
+  - Error cases: Test handling of invalid inputs, such as incorrect login credentials or incomplete order details. 
+  - Edge cases: Check system behavior with large product catalogs, high order volumes, and maximum payment amounts.
  
-- *How It Will Be Tested*:  
+- #How It Will Be Tested:  
   - The testing process will include UI testing using the following tools:
   - Selenium framework/tool for UI testing: Automate browser testing for front-end validation.
   - Selenium-webdriver: Automate user interactions with the grocery website.
   - Selenium-webdriver/chrome: Run UI tests on the Chrome browser.
   - Chromedriver: Execute Selenium tests in the Chrome browser environment.
   
-- *Pass/Fail Criteria*:  
+- #Pass/Fail Criteria:  
   - A UI test passes if the interface elements function correctly, display properly, and respond as expected to user interactions, including valid and 
     invalid inputs.
 
 ## Test Cases  
 
-### Login and Signup Tests
+## Login and Signup Tests
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
 | FR 1.1 | Navigate to Login page | UI (Selenium) | Padma |Yes |
@@ -104,14 +104,14 @@ For each functional requirement, the following will be created:
 | FR 1.4 | Submit with missing required fields| UI (Selenium) | Bhargav |Yes |
 | FR 1.4 | Click submit| UI (Selenium) | Akanksha |Yes |
 
-### Test the Admin Login Functionality
+## Test the Admin Login Functionality
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
 | FR 1.7 | Navigate to Admin Login | UI | Akanksha  |Yes |
 | FR 1.7 | Enter Email & Password| UI | Praneeth |Yes |
 | FR 1.7 | Click Submit | UI | Padma |Yes |
 
-### Browse Products by Category
+## Browse Products by Category
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
 | FR 1.5 | Select a store from the available options. | UI | Praneeth |Yes |
@@ -122,7 +122,7 @@ For each functional requirement, the following will be created:
 | FR 2.1 | Add selected products to the cart programmatically. | UI | Akanksha |Yes |
 
 
-### Place an order
+## Place an order
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
 | FR 2.2 | Retrieve and display items in the shopping cart.| UI | Akanksha |Yes |
@@ -132,14 +132,14 @@ For each functional requirement, the following will be created:
 | FR 3.1 | Select a payment method programmatically. | UI | Akanksha |Yes |
 | FR 5.3 | Retrieve confirmation notification with estimated delivery time from the system. | UI | Akanksha |Yes |
 
-### Track an Order 
+## Track an Order 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
 | FR 4.1 | Navigate to the "Orders" section| UI | Praneeth |Yes |
 | FR 5.2 | Retrieve and display all active order | UI | Varsha |Yes |
 | FR 4.1 | Select a specific order to track . | UI | Bhargav |Yes |
 
-### Leave a Review
+## Leave a Review
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
 | FR 6.1 | Navigate to the "Orders" section of the website | UI | Akanksha |Yes |
@@ -148,7 +148,7 @@ For each functional requirement, the following will be created:
 | FR 6.2 | Enter review text and select a rating. | UI | Mani Chandra |Yes |
 | FR 6.3| Click submit review | UI | Varsha |Yes |
 
-### Update Order Status
+## Update Order Status
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
 | FR 6.1 | Navigate to the "Orders" section of the website | UI | Akanksha |Yes |
@@ -157,7 +157,7 @@ For each functional requirement, the following will be created:
 | FR 6.2 | Enter review text and select a rating. | UI | Mani Chandra |Yes |
 | FR 6.3| Update order status | UI | Varsha |Yes |
 
-### Add, Edit, Update and Delete Products
+## Add, Edit, Update and Delete Products
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
 | FR 1.8 | Navigate to the "Products" section of the app. | UI | Akanksha |Yes|
@@ -166,7 +166,7 @@ For each functional requirement, the following will be created:
 | FR 1.8 | Enter product data like name, quantity, price, stock and product image and Click add product | UI | Mani Chandra |Yes |
 | FR 1.8 | Select a specific product and delete the products data .w | UI | Varsha |Yes |
 
-### Adding products to wishlist in User dashboard
+## Adding products to wishlist in User dashboard
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
 | FR 9.1 | Navigate to the "Products" section of the app | UI | Akanksha |No |
