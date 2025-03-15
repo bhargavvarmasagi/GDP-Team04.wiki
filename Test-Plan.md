@@ -1,16 +1,16 @@
 ## Introduction  
 
-### Purpose of the Document  
+## Purpose of the Document
 The testing strategy for the Maryville Grocery Delivery Website is outlined in this document, with focus on confirming its essential features, user experience, performance, and real-time order tracking. The goal of the strategy is to guarantee that the system functions properly in a variety of situations, such as edge cases, error handling, and system dependability under various loads.
 
-### Summary of the goals of the Test Plan  
+## Summary of the goals of the Test Plan  
 - Validate the functionality of core features, such as user authentication, product browsing, order placement, payment processing, real-time order tracking, and delivery status updates.
 - Ensure backend (Node.js) and frontend (HTML, CSS, JavaScript) components function correctly, handling both valid and invalid inputs efficiently.
 - Verify seamless integration of features while ensuring data accuracy, security, and system reliability.
 - Test system reliability and performance under different scenarios.
 - Validate the user account management processes, including sign-in, sign-out, and profile updates.
 
-### Constraints  
+## Constraints  
 - UI testing, integration testing, and data validation are the main areas of concentration for the testing.
 - The application's frontend and backend are built with HTML, CSS, and JavaScript, respectively, and Node.js.
 - The focus of testing will be on security, functionality, and a consistent user experience across various devices. 
