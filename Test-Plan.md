@@ -140,11 +140,38 @@ For each functional requirement, the following will be created:
 ### Leave a Review
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
-| FR 6.1 | Navigate to the "Orders" section of the app | UI | Akanksha |No |
+| FR 6.1 | Navigate to the "Orders" section of the website | UI | Akanksha |No |
 | FR 6.1 | Retrieve and display all active orders. | UI | Padma |No |
 | FR 6.2 | Select a specific order to track . | UI | Praneeth |No |
 | FR 6.2 | Enter review text and select a rating. | UI | Mani Chandra |No |
 | FR 6.3| Click submit review | UI | Varsha |No |
+
+### Update Order Status
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|------------|----------------------|----------|--------------------|-----------|
+| FR 6.1 | Navigate to the "Orders" section of the website | UI | Akanksha |No |
+| FR 6.1 | Retrieve and display all active orders. | UI | Padma |No |
+| FR 6.2 | Select a specific order to track . | UI | Praneeth |No |
+| FR 6.2 | Enter review text and select a rating. | UI | Mani Chandra |No |
+| FR 6.3| Update order status | UI | Varsha |No |
+
+### Add, Edit, Update and Delete Products
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|------------|----------------------|----------|--------------------|-----------|
+| FR 1.8 | Navigate to the "Products" section of the app. | UI | Akanksha |Yes|
+| FR 1.8 | Retrieve and display all products data. | UI | Padma |Yes |
+| FR 1.8 | Select a specific product and edit the products data . | UI | Praneeth |Yes |
+| FR 1.8 | Enter product data like name, quantity, price, stock and product image and Click add product | UI | Mani Chandra |Yes |
+| FR 1.8 | Select a specific product and delete the products data .w | UI | Varsha |Yes |
+
+### Adding products to wishlist in User dashboard
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|------------|----------------------|----------|--------------------|-----------|
+| FR 9.1 | Navigate to the "Products" section of the app | UI | Akanksha |No |
+| FR 9.2 | Retrieve and display all products data. | UI | Padma |No |
+| FR 9.2 | Select a specific product and select add to wishlist button . | UI | Praneeth |No |
+| FR 9.2 | Select wishlist button in navigation| UI | Mani Chandra |No |
+| FR 9.3| Select remove product from wishlist | UI | Varsha |No |
 
 
 
