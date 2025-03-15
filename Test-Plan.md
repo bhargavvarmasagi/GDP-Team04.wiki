@@ -51,21 +51,18 @@ The testing strategy for the Maryville Grocery Delivery Website is outlined in t
 ## Approach  
 
 ### Tools  
-
+- The testing process will include UI testing using the following tools:
+  - Selenium framework/tool for UI testing: Automate browser testing for front-end validation.
+  - Selenium-webdriver: Automate user interactions with the grocery website.
+  - Selenium-webdriver/chrome: Run UI tests on the Chrome browser.
+  - Chromedriver: Execute Selenium tests in the Chrome browser environment.
 
 
 ### Methods  
-
-#### Unit Testing  
-- Backend tests will be written using Testify and Ginkgo to test backend functions such as authentication, financial data updates, and user management.  
-- Frontend tests will use Jest and React Native Testing Library to test React Native components in isolation.  
-
-#### Integration Testing  
-- Ensure that changes made to financial data reflect in reports, budgets, and savings goals.  
-- Validate seamless transaction fetching and bank API integration.  
-
-#### Mocking and Stubbing  
-- Use *Testify mock* for mocking database calls or external services during backend testing.  
+  
+#### UI Testing
+- Perform automated UI tests to ensure proper functionality of navigation, forms, and interactive elements.
+- Validate that product browsing, order placement, and user authentication work correctly across different devices and screen sizes.
 
 ## Test Deliverables  
 
@@ -75,20 +72,14 @@ For each functional requirement, the following will be created:
   - *General cases*: Validate typical user actions like browsing products, placing orders, and making payments. 
   - *Error cases*: Test handling of invalid inputs, such as incorrect login credentials or incomplete order details. 
   - *Edge cases*: Check system behavior with large product catalogs, high order volumes, and maximum payment amounts.
-
-
-
-
-
-
  
 - *How It Will Be Tested*:  
-  - The testing process will include unit and integration testing using the following tools:
+  - The testing process will include UI testing using the following tools:
   - Selenium framework/tool for UI testing: Automate browser testing for front-end validation.
   - Selenium-webdriver: Automate user interactions with the grocery website.
   - Selenium-webdriver/chrome: Run UI tests on the Chrome browser.
   - Chromedriver: Execute Selenium tests in the Chrome browser environment.
-  - Unit testing frameworks: Validate backend functionalities with appropriate testing libraries.  
+  
 - *Pass/Fail Criteria*:  
   - A UI test passes if the interface elements function correctly, display properly, and respond as expected to user interactions, including valid and 
     invalid inputs.
