@@ -29,5 +29,6 @@
 ## [Iteration Plan (Week 6)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Iteration-Plan-(Week-6))
 ## [Iteration Plan (Week 7)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Iteration-Plan-(Week-7))
 ## [Iteration Plan (Week 10)](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Iteration-Plan-(Week-10))
+## [Test Plan](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Test-Plan)
 
 
