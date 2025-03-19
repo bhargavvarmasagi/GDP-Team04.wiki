@@ -154,7 +154,6 @@ For each functional requirement, the following will be created:
 | FR 6.1 | Navigate to the "Orders" section of the website | UI | Akanksha |Yes |
 | FR 6.1 | Retrieve and display all active orders. | UI | Padma |Yes |
 | FR 6.2 | Select a specific order to track . | UI | Praneeth |Yes |
-| FR 6.2 | Enter review text and select a rating. | UI | Mani Chandra |Yes |
 | FR 6.3| Update order status | UI | Varsha |Yes |
 
 ## Add, Edit, Update and Delete Products
