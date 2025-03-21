@@ -2,8 +2,9 @@
 ### User Registration  
 - Click on the **"Sign Up"** button.  
 - Enter your **Name, Email ID, Password, and Address** in the respective fields.  
-- Click on the **"Submit"** button to create an account.  
-### User Login
+- Click on the **"Submit"** button to create an account. 
+![image](https://github.com/user-attachments/assets/2c7ee6f3-0857-42d8-9e23-fc31179341bd)
+ ### User Login
 - Click on the **"Login"** button.
 - Enter your **Email ID** and **Password**.
 - Click on the **"Submit"** button to access the application.
