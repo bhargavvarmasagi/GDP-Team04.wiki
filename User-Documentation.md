@@ -26,7 +26,7 @@
 - Click on the **"Cart"** icon in the navigation bar.  
 - Review the items, update quantities, or remove items.  
 - Click on **"Proceed to Checkout"** to continue. 
-###Wishlist
+### Wishlist
 - Click on the **"Add to Wishlist"** button on a product page.
 - Navigate to the **"Wishlist"** section to view saved products.
 - Click on **"Move to Cart"** to add an item from the Wishlist to your cart.
