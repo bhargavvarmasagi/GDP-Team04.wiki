@@ -2,7 +2,7 @@
 ### User Registration  
 - Click on the **"Sign Up"** button.  
 - Enter your **Name, Email ID, Password, and Address** in the respective fields.  
-- Click on the **"Register"** button to create an account.  
+- Click on the **"Submit"** button to create an account.  
 ### User Login
 - Click on the **"Login"** button.
 - Enter your **Email ID** and **Password**.
