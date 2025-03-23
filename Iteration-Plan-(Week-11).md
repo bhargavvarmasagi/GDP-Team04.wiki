@@ -1,7 +1,7 @@
 ## Previous Week's Uncompleted Tasks
 | Task   | Reason for Incompletion |
 | -------- | ------- |
-|<ul><li>Complete review and rating functionality.</li><li>Improve UI for displaying reviews and ratings.</li></ul>|<ul><li>Some UI adjustments and backend validations still need to be implemented. Filtering and sorting options require further testing.</li><li>The current layout needs enhancements for better readability and user experience.</li></ul> |
+|<ul><li>Resolve pending UI adjustments and validation for linking stores to products.</li><li>Ensure products are correctly filtered based on the selected store.</li></ul>|<ul><li>Some UI adjustments and backend validations still need to be implemented. Filtering and sorting options require further testing.</li><li>The current filtering logic needs optimization for accuracy and performance.</li></ul> |
 
 ## Tasks Moved to This Week
 1. Resolve pending UI adjustments and validation for linking stores to products.
