@@ -18,8 +18,8 @@
 | Venkata Srinivasa Bhargav Varma Sagi | <ul><li>Integrate email notifications for order status updates.</li><li>Ensure that emails are triggered correctly for order acceptance, rejection, and delivery assignment.</li></ul> | Test email notifications for correctness, timeliness, and content accuracy.|
 
 ## Concrete plan
-1.Implement and integrate stock availability checks in order processing. 
-2.Automate order assignment to delivery partners. 
-3.Improve admin dashboard functionality for order updates.   
-4.Ensure accurate and timely email notifications for order status changes.
-5.Conduct thorough testing to validate seamless order workflow.
+1. Implement and integrate stock availability checks in order processing. 
+2. Automate order assignment to delivery partners. 
+3. Improve admin dashboard functionality for order updates.   
+4. Ensure accurate and timely email notifications for order status changes.
+5. Conduct thorough testing to validate seamless order workflow.
