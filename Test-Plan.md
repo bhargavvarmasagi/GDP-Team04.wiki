@@ -20,26 +20,20 @@ The testing strategy for the Maryville Grocery Delivery Website is outlined in t
 - [Functional Requirements](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-Requirements-List-%E2%80%90-Final-%E2%80%90-Group-4) 
 
 
-## Features  
-
-### To Be Tested  
+## Features To Be Tested  
 
 
-| Feature Description | List of Functional Requirements |
-|----------------------|--------------------------------|
-| User Authentication | FR 1.1, 1.2, 1.3, 1.4 |
-| User login, sign-up | FR 1.1, 1.2, 1.3, 1.4 |
-| Admin Login,, Entering details  | FR 1.7 |
-| Selecting store, Browsing by category, Displaying list of products, Selecting category | FR 1.5, 1.6|
-| Retrieving product details, Adding products to the cart | FR 1.6, 2.1 |
-| Display items in the shopping cart, Navigating to the checkout page | FR 2.1, 2.2 |
-| Retrieving payment options, Retrieving display address, Selecting delivery address| FR 3.1, 5.1 |
-| Selecting payment method, Retrieving confirmation notification, estimated delivery information | FR 3.1, 5.3 |
-| Navigate to orders section, Display active orders, Selecting order to track | FR 4.1, 5.2, 6.1 |
-| Navigate to orders section, Display all active orders, Enter review text for reviews  | FR 5.2, 6.1, 6.2 |
-| Select a rating, Submitting the review | FR 6.2, 6.3 |
-| Add, Edit, Update and Delete Products | FR 1.8|
-| Adding Products to wishlist, Removing products from wishlist | FR 9.1, 9.2, 9.3 |
+| Feature Description                           | List of Functional Requirements                |
+|-----------------------------------------------|-----------------------------------------------|
+| User Signup, Login and Admin Login           | FR 1.1, FR 1.2, FR 1.3, FR 1.4, FR 1.5, FR 1.6 |
+| Adding, Editing and Deleting Products by Admin | FR 2.1, FR 2.2, FR 2.3                        |
+| Browsing Products                             | FR 3.1, FR 3.2                                |
+| Adding Products to User Wishlist             | FR 4.1, FR 4.2                                |
+| Placing an Order                              | FR 5.1, FR 5.2                                |
+| Track an Order                                | FR 6.1                                        |
+| Updating Order Status                         | FR 7.1                                        |
+| Leaving a Review and Rating                   | FR 8.1, FR 8.2                                |
+
 
 
 ## Not to Be Tested
