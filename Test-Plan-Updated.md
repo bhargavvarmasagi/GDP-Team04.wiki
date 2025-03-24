@@ -123,10 +123,10 @@ For each functional requirement, the following will be created:
 
 ### **3. Browsing Products by Category**  
 
-| Requirement | Test Case Description | Test Type | Tester | Completed |
-|------------|----------------------|----------|--------|-----------|
-| FR 3.1 | Browsing products by category in the stores. | UI | Akanksha & Manichandra | Yes |
-| FR 3.2 | Retrieving products by category and adding selected items to cart. | UI | Akanksha & Bhargav | Yes |
+| Requirement | Test Case Description | Test Type | Tester | Completed |Test Case Sheet|
+|------------|----------------------|----------|--------|-----------|-------|
+| FR 3.1 | Browsing products by category in the stores. | UI | Akanksha & Manichandra | Yes |[Test Case Sheet F.R.3.1](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%203.1.xlsx)|
+| FR 3.2 | Retrieving products by category and adding selected items to cart. | UI | Akanksha & Bhargav | Yes |[Test Case Sheet F.R.3.2](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%203.2.xlsx)|
 
 ---
 
