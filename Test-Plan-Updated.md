@@ -130,6 +130,22 @@ For each functional requirement, the following will be created:
 
 ---
 
+### **4.Adding products to user wishlist** 
+| Requirement | Test Case Description                         | Test Type | Person Responsible   | Completed | Test Case Sheet |
+|-------------|-----------------------------------------------|-----------|----------------------|-----------|-----------------|
+| FR 4.1      | Adding products to wishlist in User dashboard | UI        | Akanksha & Praneeth   | Yes       |                 |
+| FR 4.2      | Removing product from wishlist                | UI        | Akanksha & Varsha     | Yes       |                 |
+
+---
+
+### **5.Placing an order**
+| Requirement | Test Case Description                           | Test Type | Person Responsible    | Completed | Test Case Sheet |
+|-------------|-------------------------------------------------|-----------|-----------------------|-----------|-----------------|
+| FR 5.1      | Shopping Cart Review and Checkout Process      | UI        | Akanksha & Padma      | Yes       |                 |
+| FR 5.2      | Order Confirmation and Delivery Details Selection | UI        | Akanksha & Manichandra | Yes       |                 |
+
+---
+
 ### **6. Track an Order**  
 
 | Requirement | Test Case Description | Test Type | Tester | Completed |
