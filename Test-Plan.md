@@ -20,6 +20,7 @@ The primary objective of this document is to verify that the Maryville Grocery D
 
 ## References  
 -[Project Charter] (https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Project-Charter-(Iteration-1) )
+
 -[Functional Requirements] (https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-Requirements-List-%E2%80%90-Final-%E2%80%90-Group-4 )
 
 
