@@ -128,6 +128,21 @@ For each functional requirement, the following will be created:
 | FR 5.1     | Shopping Cart Review and Checkout Process.        | UI       | Akanksha           | Yes       |
 | FR 5.2     | Order Confirmation and Delivery Details Selection. | UI       | Padma              | Yes       |
 
+## 6.Track an order:
+| Requirement | Test Case Description                      | Test Type | Person Responsible | Completed |
+|------------|-------------------------------------------|----------|--------------------|-----------|
+| FR 6.1     | Tracking an order placed by the user     | UI       | Akanksha           | Yes       |
+
+## 7.Updating order status :
+| Requirement | Test Case Description                     | Test Type | Person Responsible | Completed |
+|------------|------------------------------------------|----------|--------------------|-----------|
+| FR 7.1     | Updating the order status to the user   | UI       | Akanksha           | Yes       |
+
+## 8. Leaving a Review and Rating :
+| Requirement | Test Case Description                     | Test Type | Person Responsible | Completed |
+|------------|------------------------------------------|----------|--------------------|-----------|
+| FR 8.1     | Leave a review for the purchased product | UI       |                    |           |
+| FR 8.2     | Leave a review for the purchased product | UI       |                    |           |
 
 <head>
 
