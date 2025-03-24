@@ -114,7 +114,7 @@ For each functional requirement, the following will be created:
 ### **2. Adding, Editing, and Deleting Products by Admin**  
 
 | Requirement | Test Case Description | Test Type | Tester | Completed |Test Case Sheet|
-|------------|----------------------|----------|--------|-----------|
+|------------|----------------------|----------|--------|-----------|---------|
 | FR 2.1 | Adding products into the store by Admin | UI | Akanksha & Praneeth | No |[Test Case F.R.2.1](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%202.1.xlsx)|
 | FR 2.2 | Editing products in the store by Admin | UI | Akanksha & Varsha | No |[Test Case F.R.2.2](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%202.2.xlsx)|
 | FR 2.3 | Deleting products in the store by Admin | UI | Akanksha & Padma | Yes |[Test Case F.R.2.3](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%202.3.xlsx)|
