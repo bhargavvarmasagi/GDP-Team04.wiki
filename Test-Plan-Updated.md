@@ -133,8 +133,8 @@ For each functional requirement, the following will be created:
 ### **4. Adding products to user wishlist** 
 | Requirement | Test Case Description                         | Test Type | Person Responsible   | Completed | Test Case Sheet |
 |-------------|-----------------------------------------------|-----------|----------------------|-----------|-----------------|
-| FR 4.1      | Adding products to wishlist in User dashboard | UI        | Akanksha & Praneeth   | Yes       |                 |
-| FR 4.2      | Removing product from wishlist                | UI        | Akanksha & Varsha     | Yes       |                 |
+| FR 4.1      | Adding products to wishlist in User dashboard | UI        | Akanksha & Praneeth   | Yes       |[Test Case F.R.4.1](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%204.1.xlsx)|
+| FR 4.2      | Removing product from wishlist                | UI        | Akanksha & Varsha     | Yes       |[Test Case F.R.4.2](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%204.2.xlsx)|                 |
 
 ---
 
