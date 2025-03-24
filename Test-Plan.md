@@ -13,13 +13,14 @@ The primary objective of this document is to verify that the Maryville Grocery D
 
 
 ## Constraints  
-- UI testing, integration testing, and data validation are the main areas of concentration for the testing.
-- The application's frontend and backend are built with HTML, CSS, and JavaScript, respectively, and Node.js.
-- The focus of testing will be on security, functionality, and a consistent user experience across various devices. 
+- Limitations in Time and Resources: Non-functional testing, including security and performance testing, might not be finished because of a lack of time and resources for development.
+- Third-Party Service Dependencies: In order to send email alerts and process payments, the system depends on third-party services like Google SMTP. If these services go down, it might affect what works.
+- Database Constraints: Large datasets or a high number of concurrent users may impact system performance because SQL is used for data storage.
+
 
 ## References  
-- [Project Charter](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Project-Charter-(Iteration-1)) 
-- [Functional Requirements](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-Requirements-List-%E2%80%90-Final-%E2%80%90-Group-4) 
+-[Project Charter] (https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Project-Charter-(Iteration-1) )
+-[Functional Requirements] (https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-Requirements-List-%E2%80%90-Final-%E2%80%90-Group-4 )
 
 
 ## Features To Be Tested  
