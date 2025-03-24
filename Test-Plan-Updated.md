@@ -102,7 +102,7 @@ For each functional requirement, the following will be created:
 
 | Requirement | Test Case Description | Test Type | Tester | Completed |Test Case sheet|
 |------------|----------------------|----------|--------|-----------|------------|
-| FR 1.1 | Test the Register functionality with valid user data | UI | Akanksha & Bhargav | Yes |(https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%201.1.xlsx)| [Test Case F.R.1.1](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%201.1.xlsx) |
+| FR 1.1 | Test the Register functionality with valid user data | UI | Akanksha & Bhargav | Yes |[Test Case F.R.1.1(https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%201.1.xlsx) |
 | FR 1.2 | Test the login functionality with valid admin data | UI | Akanksha & Praneeth | Yes |
 | FR 1.3 | Test the login functionality with valid user details | UI | Akanksha & Varsha | Yes |
 | FR 1.4 | Test the Register functionality with invalid user data | UI | Akanksha & Padma | Yes |
