@@ -1,38 +1,45 @@
-## Introduction
+ 
 
-### Purpose of the Document
-This document outlines the testing strategy for the **Maryville Grocery Delivery Website**, focusing on confirming its essential features, user experience, performance, and real-time order tracking. The goal is to ensure the system functions properly in different situations, including edge cases, error handling, and system reliability under various loads.
+## Introduction  
 
-### Test Plan Goals
-The primary objective is to verify that the **Maryville Grocery Delivery Website** meets its functional requirements:
+### Purpose of the Document  
+The testing strategy for the **Maryville Grocery Delivery Website** is outlined in this document, with a focus on confirming its essential features, user experience, performance, and real-time order tracking. The goal of the strategy is to guarantee that the system functions properly in a variety of situations, such as edge cases, error handling, and system dependability under various loads.  
 
-- Validate **user registration and login** functionalities for both customers and store owners.
-- Ensure **store search and filtering** work properly.
-- Validate **order placement and scheduling** for grocery deliveries.
-- Validate **communication between customers and store owners** to guarantee a smooth user experience.
-- Validate **order tracking, payment processing, and notification systems** for seamless operation.
+### Summary of the Goals of the Test Plan  
 
-## Constraints
+The primary objective of this document is to verify that the **Maryville Grocery Delivery Website** meets its functional requirements:  
 
-- **Time & Resource Limitations**: Due to limited time and resources, non-functional testing (such as security and performance testing) might not be fully completed.
-- **Third-Party Dependencies**: The system depends on external services like **Google SMTP (for email notifications) and payment gateways**. If these services experience downtime, functionality may be affected.
-- **Database Constraints**: The use of **SQL for data storage** may impact system performance with large datasets or high concurrent users.
-
-## References
-
-- [Project Charter](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Project-Charter-(Iteration-1))
-- [Functional Requirements](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-Requirements-List-%E2%80%90-Final-%E2%80%90-Group-4)
+- Validate **user registration and login** functionalities for both users and store owners.  
+- Ensure the **store search and filtering** work properly.  
+- Validate **order placement and scheduling** for grocery deliveries.  
+- Validate **communication between customers and store owners** to guarantee a smooth and error-free user experience.  
+- Validate **order tracking, payment processing, and notification systems** to ensure easy operation.  
 
 ---
 
-# Features to be Tested
+## Constraints  
 
-### **List of Functional Requirements**
+- **Limitations in Time and Resources:** Non-functional testing, including security and performance testing, might not be finished because of a lack of time and resources for development.  
+- **Third-Party Service Dependencies:** The system depends on third-party services like **Google SMTP** for email alerts and **payment gateways**. If these services go down, it might affect functionality.  
+- **Database Constraints:** Large datasets or a high number of concurrent users may impact system performance because SQL is used for data storage.  
+
+---
+
+## References  
+
+- [Project Charter](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Project-Charter-(Iteration-1))  
+- [Functional Requirements](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Functional-Requirements-List-%E2%80%90-Final-%E2%80%90-Group-4)  
+
+---
+
+# Features To Be Tested  
+
+## **List of Functional Requirements**  
 
 | Feature | Requirement IDs |
 |---------|----------------|
 | **User Signup, Login, and Admin Login** | FR 1.1, FR 1.2, FR 1.3, FR 1.4, FR 1.5, FR 1.6 |
-| **Adding, Editing, and Deleting Products (Admin)** | FR 2.1, FR 2.2, FR 2.3 |
+| **Adding, Editing, and Deleting Products by Admin** | FR 2.1, FR 2.2, FR 2.3 |
 | **Browsing Products** | FR 3.1, FR 3.2 |
 | **Adding Products to Wishlist** | FR 4.1, FR 4.2 |
 | **Placing an Order** | FR 5.1, FR 5.2 |
@@ -41,104 +48,95 @@ The primary objective is to verify that the **Maryville Grocery Delivery Website
 
 ---
 
-# Features Not to be Tested
+## Not to Be Tested  
 
 | Feature | Requirement ID | Rationale |
 |---------|---------------|-----------|
-| **Leave a Review and Rating** | N/A | The system allows reviews but does not verify them. |
-| **Live GPS Tracking Implementation** | FR 6.2 | UI testing can verify updates, but actual GPS tracking needs backend testing. |
+| **Leave a Review and Rating** | N/A | The system can allow ratings and reviews for purchased products, but they cannot be verified. |
+| **Live GPS Tracking Implementation** | FR 6.2 | UI can verify tracking updates, but actual GPS functionality cannot be tested. |
 
 ---
 
-# Testing Approach
+## Approach  
 
-### **Tools**
-The following tools will be used for UI testing:
+### **Tools Used for UI Testing**  
 
-- **Selenium Framework/Tool** – Automates browser testing for front-end validation.
-- **Selenium WebDriver** – Simulates user interactions with the grocery website.
-- **Selenium WebDriver (Chrome)** – Executes UI tests on the Chrome browser.
-- **ChromeDriver** – Ensures seamless execution of Selenium tests in Chrome.
+- **Selenium Framework/Tool** – Automates browser testing for front-end validation.  
+- **Selenium WebDriver** – Simulates user interactions with the grocery website.  
+- **Selenium WebDriver (Chrome)** – Executes UI tests specifically on the Chrome browser.  
+- **ChromeDriver** – Ensures seamless execution of Selenium tests in the Chrome environment.  
 
-### **Methods**
-- **Automated UI Testing**: Ensure correct functionality of navigation, forms, and interactive elements.
-- **Cross-Device Testing**: Validate that product browsing, order placement, and authentication work across different screen sizes.
+### **Methods**  
 
----
-
-# Test Deliverables
-
-For each functional requirement, the following test cases will be created:
-
-- **General Cases**: Validate common user actions (e.g., browsing products, placing orders, making payments).
-- **Error Cases**: Test handling of invalid inputs (e.g., incorrect login credentials, incomplete order details).
-- **Edge Cases**: Check system behavior with large product catalogs, high order volumes, and maximum payment amounts.
-
-### **Pass/Fail Criteria**
-- A test **passes** if the UI elements function correctly, display properly, and respond as expected to valid and invalid inputs.
+- **UI Testing:**  
+  - Perform automated UI testing to ensure proper functionality of navigation, forms, and interactive elements.  
+  - Validate that product browsing, order placement, and user authentication work correctly across different devices and screen sizes.  
 
 ---
 
-# **Test Cases**
+## **Test Deliverables**  
 
-## **1. User Signup, Login, and Admin Login**
+For each functional requirement, the following will be created:  
+
+- **Test Cases**  
+  - **General cases:** Validate typical user actions like browsing products, placing orders, and making payments.  
+  - **Error cases:** Test handling of invalid inputs, such as incorrect login credentials or incomplete order details.  
+  - **Edge cases:** Check system behavior with large product catalogs, high order volumes, and maximum payment amounts.  
+
+### **How It Will Be Tested**  
+
+- **Automating Browser Testing:** Selenium framework will validate front-end interactions.  
+- **Simulating User Actions:** Selenium WebDriver will mimic real user interactions on the website.  
+- **Chrome-Specific Testing:** Selenium WebDriver (Chrome) will be used to execute tests in the Chrome browser.  
+- **Test Execution:** ChromeDriver will run the Selenium tests in a controlled Chrome environment.  
+
+### **Pass/Fail Criteria**  
+
+- A UI test **passes** if the interface elements function correctly, display properly, and respond as expected to user interactions, including valid and invalid inputs.  
+
+---
+
+## **Test Cases**  
+
+### **1. User Signup, Login, and Admin Login**  
 
 | Requirement | Test Case Description | Test Type | Tester | Completed |
 |------------|----------------------|----------|--------|-----------|
-| FR 1.1 | Test user registration with valid data | UI | Akanksha & Bhargav | Yes |
-| FR 1.2 | Test login with valid admin data | UI | Akanksha & Praneeth | Yes |
-| FR 1.3 | Test login with valid user credentials | UI | Akanksha & Varsha | Yes |
-| FR 1.4 | Test user registration with invalid data | UI | Akanksha & Padma | Yes |
-| FR 1.5 | Test login with incorrect user credentials | UI | Akanksha & Manichandra | Yes |
-| FR 1.6 | Test login with incorrect admin credentials | UI | Akanksha & Bhargav | Yes |
+| FR 1.1 | Test the Register functionality with valid user data | UI | Akanksha & Bhargav | Yes |
+| FR 1.2 | Test the login functionality with valid admin data | UI | Akanksha & Praneeth | Yes |
+| FR 1.3 | Test the login functionality with valid user details | UI | Akanksha & Varsha | Yes |
+| FR 1.4 | Test the Register functionality with invalid user data | UI | Akanksha & Padma | Yes |
+| FR 1.5 | Test the Login functionality with incorrect credentials of user | UI | Akanksha & Manichandra | Yes |
+| FR 1.6 | Test the Login functionality with incorrect credentials of admin | UI | Akanksha & Bhargav | Yes |
 
 ---
 
-## **2. Adding, Editing, and Deleting Products (Admin)**
+### **2. Adding, Editing, and Deleting Products by Admin**  
 
 | Requirement | Test Case Description | Test Type | Tester | Completed |
 |------------|----------------------|----------|--------|-----------|
-| FR 2.1 | Adding products to the store | UI | Akanksha & Praneeth | No |
-| FR 2.2 | Editing products in the store | UI | Akanksha & Varsha | No |
-| FR 2.3 | Deleting products from the store | UI | Akanksha & Padma | Yes |
+| FR 2.1 | Adding products into the store by Admin | UI | Akanksha & Praneeth | No |
+| FR 2.2 | Editing products in the store by Admin | UI | Akanksha & Varsha | No |
+| FR 2.3 | Deleting products in the store by Admin | UI | Akanksha & Padma | Yes |
 
 ---
 
-## **3. Browsing Products by Category**
+### **3. Browsing Products by Category**  
 
 | Requirement | Test Case Description | Test Type | Tester | Completed |
 |------------|----------------------|----------|--------|-----------|
-| FR 3.1 | Browsing products by category | UI | Akanksha & Manichandra | Yes |
-| FR 3.2 | Retrieving products by category and adding to cart | UI | Akanksha & Bhargav | Yes |
+| FR 3.1 | Browsing products by category in the stores. | UI | Akanksha & Manichandra | Yes |
+| FR 3.2 | Retrieving products by category and adding selected items to cart. | UI | Akanksha & Bhargav | Yes |
 
 ---
 
-## **4. Adding Products to Wishlist**
-
-| Requirement | Test Case Description | Test Type | Tester | Completed |
-|------------|----------------------|----------|--------|-----------|
-| FR 4.1 | Adding products to the wishlist | UI | Akanksha & Praneeth | Yes |
-| FR 4.2 | Removing products from wishlist | UI | Akanksha & Varsha | Yes |
-
----
-
-## **5. Placing an Order**
-
-| Requirement | Test Case Description | Test Type | Tester | Completed |
-|------------|----------------------|----------|--------|-----------|
-| FR 5.1 | Shopping cart review and checkout process | UI | Akanksha & Padma | Yes |
-| FR 5.2 | Order confirmation and delivery selection | UI | Akanksha & Manichandra | Yes |
-
----
-
-## **6. Tracking an Order**
+### **6. Track an Order**  
 
 | Requirement | Test Case Description | Test Type | Tester | Completed |
 |------------|----------------------|----------|--------|-----------|
 | FR 6.1 | Tracking an order placed by the user | UI | Akanksha & Bhargav | Yes |
 
 ---
-
 ## **7. Updating Order Status**
 
 | Requirement | Test Case Description | Test Type | Tester | Completed |
@@ -147,5 +145,3 @@ For each functional requirement, the following test cases will be created:
 
 ---
 
-## **Conclusion**
-This test plan ensures that the **Maryville Grocery Delivery Website** meets its functional requirements, providing a smooth and reliable grocery shopping experience for users.
