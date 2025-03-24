@@ -148,16 +148,16 @@ For each functional requirement, the following will be created:
 
 ### **6. Track an Order**  
 
-| Requirement | Test Case Description | Test Type | Tester | Completed |
-|------------|----------------------|----------|--------|-----------|
-| FR 6.1 | Tracking an order placed by the user | UI | Akanksha & Bhargav | Yes |
+| Requirement | Test Case Description | Test Type | Tester | Completed |Test Case Sheet|
+|------------|----------------------|----------|--------|-----------|------|
+| FR 6.1 | Tracking an order placed by the user | UI | Akanksha & Bhargav | Yes |[Test Case Sheet F.R.6.1](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%206.1.xlsx)|
 
 ---
 ## **7. Updating Order Status**
 
-| Requirement | Test Case Description | Test Type | Tester | Completed |
-|------------|----------------------|----------|--------|-----------|
-| FR 7.1 | Updating order status for the user | UI | Akanksha & Praneeth | Yes |
+| Requirement | Test Case Description | Test Type | Tester | Completed |Test Case Sheet|
+|------------|----------------------|----------|--------|-----------|-------|
+| FR 7.1 | Updating order status for the user | UI | Akanksha & Praneeth | Yes |[Test Case Sheet F.R.7.1](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%207.1.xlsx)|
 
 ---
 
