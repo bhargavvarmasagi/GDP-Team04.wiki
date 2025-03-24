@@ -103,11 +103,11 @@ For each functional requirement, the following will be created:
 | Requirement | Test Case Description | Test Type | Tester | Completed |Test Case sheet|
 |------------|----------------------|----------|--------|-----------|------------|
 | FR 1.1 | Test the Register functionality with valid user data | UI | Akanksha & Bhargav | Yes |[Test Case F.R.1.1](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%201.1.xlsx)|
-| FR 1.2 | Test the login functionality with valid admin data | UI | Akanksha & Praneeth | Yes |
-| FR 1.3 | Test the login functionality with valid user details | UI | Akanksha & Varsha | Yes |
-| FR 1.4 | Test the Register functionality with invalid user data | UI | Akanksha & Padma | Yes |
-| FR 1.5 | Test the Login functionality with incorrect credentials of user | UI | Akanksha & Manichandra | Yes |
-| FR 1.6 | Test the Login functionality with incorrect credentials of admin | UI | Akanksha & Bhargav | Yes |
+| FR 1.2 | Test the login functionality with valid admin data | UI | Akanksha & Praneeth | Yes |[Test Case F.R.1.2](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%201.2.xlsx)|
+| FR 1.3 | Test the login functionality with valid user details | UI | Akanksha & Varsha | Yes |[Test Case F.R.1.3](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%201.3.xlsx)|
+| FR 1.4 | Test the Register functionality with invalid user data | UI | Akanksha & Padma | Yes |[Test Case F.R.1.4](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%201.4.xlsx)|
+| FR 1.5 | Test the Login functionality with incorrect credentials of user | UI | Akanksha & Manichandra | Yes |[Test Case F.R.1.5](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%201.5.xlsx)|
+| FR 1.6 | Test the Login functionality with incorrect credentials of admin | UI | Akanksha & Bhargav | Yes |[Test Case F.R.1.6](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%201.6.xlsx)|
 
 ---
 
