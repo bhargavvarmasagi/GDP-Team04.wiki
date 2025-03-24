@@ -51,18 +51,20 @@ The primary objective of this document is to verify that the Maryville Grocery D
 ## Approach  
 
 ### Tools  
-- The testing process will include UI testing using the following tools:
-  - Selenium framework/tool for UI testing: Automate browser testing for front-end validation.
-  - Selenium-webdriver: Automate user interactions with the grocery website.
-  - Selenium-webdriver/chrome: Run UI tests on the Chrome browser.
-  - Chromedriver: Execute Selenium tests in the Chrome browser environment.
+- The testing process will include UIing using the following tools:
+ - Selenium framework/tool for UIing: Automate browser testing for front-end validation.
+ - Selenium-webdriver: Automate user interactions with the grocery website.
+ - Selenium-webdriver/chrome: Run UIs on the Chrome browser.
+ - Chromedriver: Execute Selenium tests in the Chrome browser environment.
+
 
 
 ### Methods  
   
 #### UI Testing
-- Perform automated UI tests to ensure proper functionality of navigation, forms, and interactive elements.
+- Perform automated UI testing to ensure proper functionality of navigation, forms, and interactive elements.
 - Validate that product browsing, order placement, and user authentication work correctly across different devices and screen sizes.
+
 
 ## Test Deliverables  
 
@@ -75,10 +77,10 @@ For each functional requirement, the following will be created:
  
 ### How It Will Be Tested
   - The testing process will include UI testing using the following tools:
-  - Selenium framework/tool for UI testing: Automate browser testing for front-end validation.
-  - Selenium-webdriver: Automate user interactions with the grocery website.
-  - Selenium-webdriver/chrome: Run UI tests on the Chrome browser.
-  - Chromedriver: Execute Selenium tests in the Chrome browser environment.
+  - **Selenium framework/tool for UI testing:** Automate browser testing for front-end validation.
+  - **Selenium-webdriver:** Automate user interactions with the grocery website.
+  - **Selenium-webdriver/chrome:** Run UI tests on the Chrome browser.
+  - **Chromedriver:** Execute Selenium tests in the Chrome browser environment.
   
 ### Pass/Fail Criteria
   - A UI test passes if the interface elements function correctly, display properly, and respond as expected to user interactions, including valid and 
@@ -87,20 +89,15 @@ For each functional requirement, the following will be created:
 ## Test Cases  
 
 ## Login and Signup Tests
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-|------------|----------------------|----------|--------------------|-----------|
-| FR 1.1 | Navigate to Login page | UI | Padma |Yes |
-| FR 1.1 | Enter Email & Password | UI | Akanksha |Yes |
-| FR 1.1 | Click Submit | UI | Varsha |Yes |
-| FR 1.2 | Enter Email & Password with incorrect details| UI | Akanksha |Yes |
-| FR 1.2 | Click submit with incorrect details| UI | Mani Chandra |Yes |
-| FR 1.3 | Navigate to Signup page| UI | Padma |Yes |
-| FR 1.3 | Enter valid inputs | UI | Bhargav |Yes |
-| FR 1.3 | Click submit| UI | Akanksha |Yes |
-| FR 1.4 | Enter invalid email format | UI | Varsha |Yes |
-| FR 1.4 | Enter mismatched passwords| UI | Akanksha |Yes |
-| FR 1.4 | Submit with missing required fields| UI | Bhargav |Yes |
-| FR 1.4 | Click submit| UI | Akanksha |Yes |
+| Requirement | Test Case Description                                       | Test Type | Person Responsible | Completed |
+|------------|------------------------------------------------|----------|--------------------|-----------|
+| FR 1.1     | Test the Register functionality with valid user data      | UI Test  | Padma              | Yes       |
+| FR 1.2     | Test the login functionality with valid admin data        | UI       | Akanksha           | Yes       |
+| FR 1.3     | Test the login functionality with valid user details      | UI       | Varsha             | Yes       |
+| FR 1.4     | Test the Register functionality with invalid user data    | UI       | Akanksha           | Yes       |
+| FR 1.5     | Test the Login functionality with incorrect credentials of user | UI       | Mani Chandra       | Yes       |
+| FR 1.6     | Test the Login functionality with incorrect credentials of admin | UI       | Padma              | Yes       |
+
 
 ## Test the Admin Login Functionality
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
