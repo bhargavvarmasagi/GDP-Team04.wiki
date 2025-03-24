@@ -141,8 +141,8 @@ For each functional requirement, the following will be created:
 ### **5. Placing an order**
 | Requirement | Test Case Description                           | Test Type | Person Responsible    | Completed | Test Case Sheet |
 |-------------|-------------------------------------------------|-----------|-----------------------|-----------|-----------------|
-| FR 5.1      | Shopping Cart Review and Checkout Process      | UI        | Akanksha & Padma      | Yes       |                 |
-| FR 5.2      | Order Confirmation and Delivery Details Selection | UI        | Akanksha & Manichandra | Yes       |                 |
+| FR 5.1      | Shopping Cart Review and Checkout Process      | UI        | Akanksha & Padma      | Yes       | [Test Case F.R.5.1](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%205.1.xlsx) |
+| FR 5.2      | Order Confirmation and Delivery Details Selection | UI        | Akanksha & Manichandra | Yes       |[Test Case F.R.5.2](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%205.2.xlsx) |
 
 ---
 
