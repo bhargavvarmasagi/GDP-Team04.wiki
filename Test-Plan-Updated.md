@@ -3,7 +3,7 @@
 ## Introduction  
 
 ### Purpose of the Document  
-The testing strategy for the **Maryville Grocery Delivery Website** is outlined in this document, with a focus on confirming its essential features, user experience, performance, and real-time order tracking. The goal of the strategy is to guarantee that the system functions properly in a variety of situations, such as edge cases, error handling, and system dependability under various loads.  
+The testing strategy for the **Maryville Grocery Delivery Website** is outlined in this document, with a focus on confirming its essential features, user experience, performance, and order tracking. The goal of the strategy is to guarantee that the system functions properly in a variety of situations, such as edge cases, error handling, and system dependability under various loads.  
 
 ### Summary of the Goals of the Test Plan  
 
