@@ -1,8 +1,8 @@
 # User Documentation - GDP II
 
-# Maryville Grocery Delivery App  
+## Maryville Grocery Delivery App  
 
-## Overview  
+### Overview  
 The **Maryville Grocery Delivery App** offers a quick and easy way for locals to explore, order, and receive groceries from nearby stores, making shopping more convenient.  
 
 ### Features:  
