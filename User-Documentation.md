@@ -1,5 +1,5 @@
 
-## Maryville Grocery Delivery App  
+## Maryville Grocery Delivery Website  
 ### Overview  
 The **Maryville Grocery Delivery App** offers a quick and easy way for locals to explore, order, and receive groceries from nearby stores, making shopping more convenient.  
 
