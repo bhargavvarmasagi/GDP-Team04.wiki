@@ -47,8 +47,7 @@ The **Maryville Grocery Delivery App** offers a quick and easy way for locals to
 - Users can **rate and review** their purchases, helping stores understand customer satisfaction.  
 
 ---
-
-For more details, visit the [GitHub repository](https://github.com/) (Replace with actual link).  
+ 
 
 ### User Registration  
 - Click on the **"Sign Up"** button.  
