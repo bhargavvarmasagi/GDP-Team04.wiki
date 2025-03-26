@@ -1,4 +1,55 @@
 # User Documentation - GDP II
+
+# Maryville Grocery Delivery App  
+
+## Overview  
+The **Maryville Grocery Delivery App** offers a quick and easy way for locals to explore, order, and receive groceries from nearby stores, making shopping more convenient.  
+
+### Features:  
+- **Browse Groceries:** Users can explore a variety of groceries from multiple stores.  
+- **Order Management:** Users can place and manage grocery orders with delivery scheduling.  
+- **Secure Payments:** The platform ensures safe transactions through an efficient payment gateway.  
+- **Admin Management:** Admins can manage stores, products, and orders.  
+
+## Installation  
+
+### 1. Install Node.js  
+- Download the latest version from [nodejs.org](https://nodejs.org/).  
+- Follow the installation instructions for your operating system (Windows, Mac, or Linux).  
+- Node.js is essential for building the application backend.  
+
+### 2. Install an IDE  
+- Use an **Integrated Development Environment (IDE)** to write and run code.  
+- We recommend **Visual Studio Code (VS Code)**.  
+- Download it from [VS Code official website](https://code.visualstudio.com/).  
+
+### 3. Setting Up the Database  
+- Use **MySQL** to manage the application's data.  
+- Create the necessary database tables.  
+
+## Frontend Technologies  
+- **HTML** – Structures the content of the website.  
+- **CSS** – Styles the website for a visually appealing design.  
+- **JavaScript** – Enhances interactivity and functionality.  
+
+## Key Features  
+
+### 🛒 Product Search & Filtering  
+- Users can easily **search and filter** products to find what they need.  
+
+### ❤️ Adding to Wishlist  
+- Users can **save favorite products** by clicking the wishlist symbol.  
+
+### 🛍️ Adding to Cart  
+- Users can **add multiple products to the cart** and review their selection before placing an order.  
+
+### ⭐ Customer Reviews & Ratings  
+- Users can **rate and review** their purchases, helping stores understand customer satisfaction.  
+
+---
+
+For more details, visit the [GitHub repository](https://github.com/) (Replace with actual link).  
+
 ### User Registration  
 - Click on the **"Sign Up"** button.  
 - Enter your **Name, Email ID, Password, and Address** in the respective fields.  
