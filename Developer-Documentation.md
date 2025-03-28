@@ -43,7 +43,7 @@ ________________________________________
 
 ### 2. **Google SMTP Setup**
 
-1. Enable App Passwords:  
+1.  Enable App Passwords:  
        • Navigate to [Google Account Security](https://myaccount.google.com/security).  
        • Enable 2-Step Verification if not already done.  
        • Generate an App Password for email authentication.  
@@ -60,10 +60,11 @@ ________________________________________
 
 ### **4. GitHub Repository Setup**   
 
-              1. Create a repository named maryville-mart on GitHub.
-              2. Clone the repository:
-                    ```bash
-	            git clone <repository_url>
+1. Create a repository named maryville-mart on GitHub.
+2. Clone the repository:
+ ```
+git clone <repository_url>
+```
 ________________________________________
 
 ## **Project Setup**
