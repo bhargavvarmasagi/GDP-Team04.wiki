@@ -50,18 +50,18 @@ ________________________________________
 
 ### **3. MySQL Database Setup**
 
-            • **Install MySQL** from the [MySQL Official Site](https://www.mysql.com/).  
-            • **Create a new database:**  
+            1. **Install MySQL** from the [MySQL Official Site](https://www.mysql.com/).  
+            2. **Create a new database:**  
                  ```sql
                   CREATE DATABASE maryville_mart;
-                   USE maryville_mart;  ```sql
-            • Define tables (Users, Products, Orders, etc.) as per schema.  
+                   USE maryville_mart;  
+            3. Define tables (Users, Products, Orders, etc.) as per schema.  
 
 ### **4. GitHub Repository Setup**   
 
-              • Create a repository named maryville-mart on GitHub.
-              •	Clone the repository:
-                   
+              1. Create a repository named maryville-mart on GitHub.
+              2. Clone the repository:
+                    ```bash
 	            git clone <repository_url>
 ________________________________________
 Project Setup
