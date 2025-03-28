@@ -5,7 +5,7 @@ Maryville Mart is an e-commerce web platform that allows users to browse, purcha
 ________________________________________
 ### **Technologies Used**
 **Backend**
-•	**Node.js with Express.js** - Implements server-side logic, API endpoints, and routing.
+•	**Node.js with Express.js** - Implements server-side logic, API endpoints, and routing./br
 •	**MySQL **- Manages relational database storage for users, products, and orders.
 •	**Google SMTP** - Sends transactional emails such as order confirmations and user verification.
 •	**Cloudinary** - Stores product images securely in the cloud.
