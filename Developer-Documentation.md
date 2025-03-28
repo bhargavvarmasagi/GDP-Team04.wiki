@@ -128,7 +128,7 @@ npm run start
 
  • Server runs on http://localhost:4000
 
-###  **5. Testing with Jest  **
+### **5. Testing with Jest** 
 
 Run tests using:  
 ```
@@ -181,7 +181,8 @@ ________________________________________
 ### **User Authentication**
 
 • Register User  
-`POST /api/auth /register `
+`POST /api/auth /register `  
+
 • Login User  
  `(POST /api/auth/login)`
 
@@ -189,17 +190,21 @@ ________________________________________
 
 • Get All Products  
 ` (GET /api/public/getProducts)`  
+
 • Add New Product  
  `(POST /api/admin/products)`  
+
 • Update Product  
 ` (PUT /api/admin /products/:id)`  
+
 • Delete Product  
 ` (DELETE /api/admin /products/:id)`  
 
 ### **Order Processing**
 
 • Create Order  
-`(POST /api/public /order)`  
+`(POST /api/public /order)` 
+ 
 • Fetch Orders   
 `(GET /api/public /orders)`
 ________________________________________
