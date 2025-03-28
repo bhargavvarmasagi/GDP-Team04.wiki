@@ -3,16 +3,18 @@
 * **Programming Languages:** JavaScript (for both frontend and backend development)​.
 
 * **Frameworks and Libraries:**
-Frontend: React.js (for building user interfaces)​
-Backend: Node.js with Express.js (for server-side logic and API development)​
-* **Database:** MongoDB (for data storage and retrieval)​
+1. Frontend: React.js (for building user interfaces)​
+1. Backend: Node.js with Express.js (for server-side logic and API development)​
+* **Database:** 
+MongoDB (for data storage and retrieval)​
 
-* **Version Control:** Git (for source code management)​
+* **Version Control:** 
+Git (for source code management)​
 
-* **Repository Hosting:** GitHub (for hosting the project repository)​
+* **Repository Hosting:** 
+GitHub (for hosting the project repository)​
 
 * **Package Managers:**
-
 npm: Node Package Manager (for managing project dependencies)​
 
 * **Development Tools:**
