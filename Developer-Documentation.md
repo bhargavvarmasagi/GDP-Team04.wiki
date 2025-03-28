@@ -36,6 +36,7 @@ ________________________________________
 ## Configuration Guide
 
 1. **[Cloudinary](https://cloudinary.com/) Setup**
+
 1.	Sign up at Cloudinary.
 2.	Retrieve API credentials from the dashboard:
                 * Cloud Name
