@@ -62,6 +62,7 @@ ________________________________________
 
 1. Create a repository named maryville-mart on GitHub.
 2. Clone the repository:
+
  ```
 git clone <repository_url>
 ```
@@ -78,9 +79,10 @@ ________________________________________
     npm init -y
    ```  
 3. Install required dependencies:  
-   ```
- npm install express mysql nodemailer cloudinary dotenv selenium-web-driver  
-  ``` 
+
+```
+npm install express mysql nodemailer cloudinary dotenv selenium-web-driver  
+ ``` 
 
 ### **2. Environment Variables Configuration**
 
@@ -105,20 +107,27 @@ Run the SQL schema setup in MySQL to create necessary tables (Users, Products, O
 ### **4. Running the Backend Server**
 
 1. Navigate to the backend directory:  
-```	cd maryville-mart-backend ```
+
+```	
+cd maryville-mart-backend 
+```
 
 2. Install dependencies:
+
 ```
  npm install
  ```
 
 3. Start the server:
+
 ```
 npm run start 
  ```  
+
  • Server runs on http://localhost:4000
 
 4. Testing with Jest  
+
 Run tests using:  
 ```
  npm run test:ui 
