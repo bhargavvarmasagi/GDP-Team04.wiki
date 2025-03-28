@@ -7,7 +7,7 @@ ______________________________________
 
  ## **Technologies Used**
 
-* ### **Backend**
+### **Backend**
 
 •	**Node.js with Express.js -** Implements server-side logic, API endpoints, and routing.
 
@@ -17,17 +17,17 @@ ______________________________________
 
 •	**Cloudinary -** Stores product images securely in the cloud.
 
-### *** Frontend**
+### **Frontend**
 
 •	**HTML, CSS, JavaScript -** Powers the responsive and user-friendly interface.
 
-* ### **Testing**
+### **Testing**
 
 •	**Selenium-web-driver:** Facilitates to write ui test cases to run tests in chrome browser.
 
 •	**Selenium tool:** Facilitates to to run test cases in chrome browser.
 
-* ### **Development Tools**
+### **Development Tools**
 
 •	**GitHub -** Version control and code collaboration.
 
@@ -35,14 +35,16 @@ ______________________________________
 
 •	**Visual Studio Code - **Recommended IDE for development.
 ________________________________________
-Configuration Guide
+
+## **Configuration Guide**
+
 1. [Cloudinary](https://cloudinary.com/) Setup
-1.	Sign up at Cloudinary.
-2.	Retrieve API credentials from the dashboard:
-•	Cloud Name
-•	API Key
-•	API Secret
-3.	Edit the Cloudinary Env variables in .env file
+	* Sign up at Cloudinary.
+	* Retrieve API credentials from the dashboard:
+                • Cloud Name
+                • API Key
+                • API Secret
+	* Edit the Cloudinary Env variables in .env file
 2. Google SMTP Setup
 1.	Enable App Passwords:
 o	Navigate to [Google Account Security](https://myaccount.google.com/security).
