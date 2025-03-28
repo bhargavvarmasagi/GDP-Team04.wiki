@@ -61,7 +61,7 @@ ________________________________________
 
               • Create a repository named maryville-mart on GitHub.
               •	Clone the repository:
-                   ```sql
+                   
 	            git clone <repository_url>
 ________________________________________
 Project Setup
