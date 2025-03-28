@@ -52,10 +52,11 @@ ________________________________________
 
 1. **Install MySQL** from the [MySQL Official Site](https://www.mysql.com/).  
 2. **Create a new database:**  
-     ```
-       CREATE DATABASE maryville_mart;
-       USE maryville_mart;  
-     ```
+
+```
+CREATE DATABASE maryville_mart;
+USE maryville_mart;  
+```
 3. Define tables (Users, Products, Orders, etc.) as per schema.  
 
 ### **4. GitHub Repository Setup**   
@@ -74,15 +75,16 @@ ________________________________________
 
 1. Install Node.js from [Node.js Official Site](https://nodejs.org/).  
 2. Set up the backend project:  
-   ```
-   mkdir maryville-mart-backend && cd maryville-mart-backend
-    npm init -y
-   ```  
+
+```
+mkdir maryville-mart-backend && cd maryville-mart-backend
+npm init -y
+```  
 3. Install required dependencies:  
 
 ```
 npm install express mysql nodemailer cloudinary dotenv selenium-web-driver  
- ``` 
+``` 
 
 ### **2. Environment Variables Configuration**
 
@@ -115,14 +117,14 @@ cd maryville-mart-backend
 2. Install dependencies:
 
 ```
- npm install
- ```
+npm install
+```
 
 3. Start the server:
 
 ```
 npm run start 
- ```  
+```  
 
  • Server runs on http://localhost:4000
 
@@ -130,7 +132,7 @@ npm run start
 
 Run tests using:  
 ```
- npm run test:ui 
+npm run test:ui 
 ```
 ________________________________________
 
@@ -146,24 +148,27 @@ git clone <repository_url>
 Create feature branches for development:  
 ``` 
 git checkout -b feature/<feature-name>
- ```
+```
 
 ### **3. Committing Changes**
 
 1. Stage changes:  
-  ```
- git add .
- ```
 
-2. Commit changes:  
-  ```
- git commit -m "Commit message" 
+```
+git add .
 ```
 
-3. Push to GitHub:  
+2. Commit changes:
+  
 ```
- git push origin <branch>
- ``` 
+git commit -m "Commit message" 
+```
+
+3. Push to GitHub:
+  
+```
+git push origin <branch>
+``` 
 
 ### **4. Code Review & Merge Process**
 
