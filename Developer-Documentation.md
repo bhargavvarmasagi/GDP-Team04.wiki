@@ -27,23 +27,24 @@ ______________________________________
 
 •	**GitHub -** Version control and code collaboration.  
 •	**Postman -** API testing and debugging.  
-•	**Visual Studio Code - **Recommended IDE for development.
+•	**Visual Studio Code -** Recommended IDE for development.
 ________________________________________
 
 ## **Configuration Guide**
 
-1. [Cloudinary](https://cloudinary.com/) Setup
+1. **[Cloudinary](https://cloudinary.com/) Setup**
 	* Sign up at Cloudinary.
 	* Retrieve API credentials from the dashboard:
                 • Cloud Name
                 • API Key
                 • API Secret
-	* Edit the Cloudinary Env variables in .env file
-2. Google SMTP Setup
-1.	Enable App Passwords:
-o	Navigate to [Google Account Security](https://myaccount.google.com/security).
-o	Enable 2-Step Verification if not already done.
-o	Generate an App Password for email authentication.
+	* Edit the Cloudinary Env variables in .env file  
+
+2. **Google SMTP Setup**
+	* Enable App Passwords:
+                o Navigate to [Google Account Security](https://myaccount.google.com/security).
+                o Enable 2-Step Verification if not already done.
+                o Generate an App Password for email authentication.
 3. MySQL Database Setup
 1.	Install MySQL from [MySQL Official Site](https://www.mysql.com/downloads/).
 2.	Create a new database:
