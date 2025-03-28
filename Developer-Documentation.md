@@ -126,7 +126,7 @@ npm run start
 
  • Server runs on http://localhost:4000
 
-4. Testing with Jest  
+###  **5. Testing with Jest  **
 
 Run tests using:  
 ```
@@ -165,8 +165,9 @@ git checkout -b feature/<feature-name>
  git push origin <branch>
  ``` 
 
-4. Code Review & Merge Process
-• Submit a Pull Request (PR) for code review.
+### **4. Code Review & Merge Process**
+
+• Submit a Pull Request (PR) for code review.  
 • Upon approval, merge into the main branch.
 ________________________________________
 
@@ -174,19 +175,31 @@ ________________________________________
 
 ### **User Authentication**
 
-• Register User 
+• Register User  
 `POST /api/auth /register `
-• Login User (POST /api/auth/login)
+• Login User  
+ `(POST /api/auth/login)`
 
 ### **Product Management**
-•	Get All Products (GET /api/public/getProducts)
-•	Add New Product (POST /api/admin/products)
-•	Update Product (PUT /api/admin /products/:id)
-•	Delete Product (DELETE /api/admin /products/:id)
-Order Processing
-•	Create Order (POST /api/public /order)
-•	Fetch Orders (GET /api/public /orders)
+
+• Get All Products  
+` (GET /api/public/getProducts)`  
+• Add New Product  
+ `(POST /api/admin/products)`  
+• Update Product  
+` (PUT /api/admin /products/:id)`  
+• Delete Product  
+` (DELETE /api/admin /products/:id)`  
+
+### **Order Processing**
+
+• Create Order  
+`(POST /api/public /order)`  
+• Fetch Orders   
+`(GET /api/public /orders)`
 ________________________________________
-Conclusion
+
+## **Conclusion**
+
 This documentation serves as a technical guide for setting up and developing the Maryville Mart e-commerce platform. It covers configuration, development workflow, API reference, and testing strategies, ensuring smooth project execution for developers. Happy coding!
 ________________________________________
