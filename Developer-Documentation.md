@@ -6,16 +6,25 @@ ________________________________________
 ### **Technologies Used**
 
 **Backend**
+
 •	**Node.js with Express.js** - Implements server-side logic, API endpoints, and routing.
 
 •	**MySQL**- Manages relational database storage for users, products, and orders.
+
 •	**Google SMTP** - Sends transactional emails such as order confirmations and user verification.
+
 •	**Cloudinary** - Stores product images securely in the cloud.
+
 **Frontend**
+
 •	**HTML, CSS, JavaScript** - Powers the responsive and user-friendly interface.
+
 **Testing**
+
 •	Selenium-web-driver: Facilitates to write ui test cases to run tests in chrome browser.
+
 •	Selenium tool: Facilitates to to run test cases in chrome browser.
+
 **Development Tools**
 •	GitHub - Version control and code collaboration.
 •	Postman - API testing and debugging.
