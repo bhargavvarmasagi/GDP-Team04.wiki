@@ -54,7 +54,7 @@ ________________________________________
             • **Create a new database:**  
                  ```sql
                   CREATE DATABASE maryville_mart;
-                   USE maryville_mart;  
+                   USE maryville_mart;  ```sql
             • Define tables (Users, Products, Orders, etc.) as per schema.  
 
 ### **4. GitHub Repository Setup**   
