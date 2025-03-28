@@ -48,13 +48,13 @@ ________________________________________
                   • Enable 2-Step Verification if not already done.  
                   • Generate an App Password for email authentication.  
 
-**3. MySQL Database Setup**
+**3.  Database Setup**
 
-           • Install MySQL from [MySQL Official Site](https://www.mysql.com/downloads/).
-           • Create a new database:   
+           • Install MySQL from [MySQL Official Site](https://www.mysql.com/downloads/).   
+           • Create a new database:  
           <pre> ```sql CREATE DATABASE maryville_mart;  
-         USE maryville_mart;  ```</pre>
-          • Define tables (Users, Products, Orders, etc.) as per schema.
+         USE maryville_mart;  ```</pre>  
+          • Define tables (Users, Products, Orders, etc.) as per schema.  
 
 4. GitHub Repository Setup
 1.	Create a repository named maryville-mart on GitHub.
