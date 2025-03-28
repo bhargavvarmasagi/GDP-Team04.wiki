@@ -1,10 +1,11 @@
 # **Maryville Mart - Developer Documentation**
 
-**## Project Overview**
+ ## **Project Overview**
 
 Maryville Mart is an e-commerce web platform that allows users to browse, purchase, and manage products online. The system supports secure authentication, product management, and order processing, ensuring a seamless shopping experience. The backend handles business logic, database management, and email notifications, while the frontend provides a dynamic user interface for customer interactions.
-________________________________________
-**## Technologies Used**
+______________________________________
+
+ ## **Technologies Used**
 
 * ### **Backend**
 
