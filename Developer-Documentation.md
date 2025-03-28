@@ -38,3 +38,9 @@ React Testing Library (For testing React components​)
 * **Linting and Formatting:**
 1. ESLint (For identifying and fixing problems in JavaScript code​)
 2. Prettier (For code formatting to maintain consistency)
+
+## Setting Up the Development Environment
+
+**1. Clone the Repository:**
+
+`git clone https://github.com/bhargavvarmasagi/GDP-Team04.git`
