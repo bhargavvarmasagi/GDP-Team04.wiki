@@ -43,19 +43,20 @@ ________________________________________
 
 ### 2. **Google SMTP Setup**
 
-	1. Enable App Passwords:  
-                  • Navigate to [Google Account Security](https://myaccount.google.com/security).  
-                  • Enable 2-Step Verification if not already done.  
-                  • Generate an App Password for email authentication.  
+1. Enable App Passwords:  
+       • Navigate to [Google Account Security](https://myaccount.google.com/security).  
+       • Enable 2-Step Verification if not already done.  
+       • Generate an App Password for email authentication.  
 
 ### **3. MySQL Database Setup**
 
-            1. **Install MySQL** from the [MySQL Official Site](https://www.mysql.com/).  
-            2. **Create a new database:**  
-                 ```sql
-                  CREATE DATABASE maryville_mart;
-                   USE maryville_mart;  
-            3. Define tables (Users, Products, Orders, etc.) as per schema.  
+1. **Install MySQL** from the [MySQL Official Site](https://www.mysql.com/).  
+2. **Create a new database:**  
+     ```
+       CREATE DATABASE maryville_mart;
+       USE maryville_mart;  
+     ```
+3. Define tables (Users, Products, Orders, etc.) as per schema.  
 
 ### **4. GitHub Repository Setup**   
 
