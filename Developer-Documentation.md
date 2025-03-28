@@ -41,10 +41,11 @@ ________________________________________
 	* Edit the Cloudinary Env variables in .env file  
 
 2. **Google SMTP Setup**
-	* Enable App Passwords:
-                o Navigate to [Google Account Security](https://myaccount.google.com/security).
-                o Enable 2-Step Verification if not already done.
-                o Generate an App Password for email authentication.
+
+	* Enable App Passwords:  
+                o Navigate to [Google Account Security](https://myaccount.google.com/security).  
+                o Enable 2-Step Verification if not already done.  
+                o Generate an App Password for email authentication.  
 
 **3. MySQL Database Setup**
 
