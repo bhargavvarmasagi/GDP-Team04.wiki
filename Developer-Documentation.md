@@ -71,19 +71,16 @@ ________________________________________
 
 ### **1. Backend Installation**
 
-           1. Install Node.js from [Node.js Official Site](https://nodejs.org/).  
-
-           2. Set up the backend project:  
-
-              ```
-              mkdir maryville-mart-backend && cd maryville-mart-backend
-              npm init -y
-               ```
-
-         3. Install required dependencies:  
-         ```
-	 npm install express mysql nodemailer cloudinary dotenv selenium-web-driver  
-          ```
+1. Install Node.js from [Node.js Official Site](https://nodejs.org/).  
+2. Set up the backend project:  
+   ```
+   mkdir maryville-mart-backend && cd maryville-mart-backend
+    npm init -y
+   ```  
+3. Install required dependencies:  
+   ```
+ npm install express mysql nodemailer cloudinary dotenv selenium-web-driver  
+  ``` 
 
 ### **2. Environment Variables Configuration**
 
@@ -107,39 +104,58 @@ Run the SQL schema setup in MySQL to create necessary tables (Users, Products, O
 
 ### **4. Running the Backend Server**
 
-           1.Navigate to the backend directory:
-<pre>	cd maryville-mart-backend </pre>
-3.	Install dependencies:
-4.	npm install
-5.	Start the server:
-6.	npm run start
-•	Server runs on http://localhost:4000
-5. Testing with Jest
-Run tests using:
-•	npm run test:ui
+1. Navigate to the backend directory:  
+```	cd maryville-mart-backend ```
+
+2. Install dependencies:
+``` npm install ```
+
+3. Start the server:
+```	npm run start  ```
+ • Server runs on http://localhost:4000
+
+4. Testing with Jest  
+Run tests using:  
+``` npm run test:ui ```
 ________________________________________
-Development Workflow
-1. Cloning the Repository
+
+## **Development Workflow** 
+
+### **1. Cloning the Repository**
+```
 git clone <repository_url>
-2. Branching Strategy
-•	Create feature branches for development:
-•	git checkout -b feature/<feature-name>
-3. Committing Changes
-•	Stage changes:
-•	git add .
-•	Commit changes:
-•	git commit -m "Commit message"
-•	Push to GitHub:
-•	git push origin <branch>
+```
+
+### **2. Branching Strategy**
+
+Create feature branches for development:  
+``` git checkout -b feature/<feature-name> ```
+
+### **3. Committing Changes**
+
+1. Stage changes:  
+  ``` git add . ```
+
+2. Commit changes:  
+  ``` git commit -m "Commit message" ```
+
+3. Push to GitHub:  
+``` git push origin <branch> ``` 
+
 4. Code Review & Merge Process
-•	Submit a Pull Request (PR) for code review.
-•	Upon approval, merge into the main branch.
+• Submit a Pull Request (PR) for code review.
+• Upon approval, merge into the main branch.
 ________________________________________
-API Endpoints (For Postman)
-User Authentication
-•	Register User (POST /api/auth /register)
-•	Login User (POST /api/auth/login)
-Product Management
+
+## **API Endpoints (For Postman)**
+
+### **User Authentication**
+
+• Register User 
+`POST /api/auth /register `
+• Login User (POST /api/auth/login)
+
+### **Product Management**
 •	Get All Products (GET /api/public/getProducts)
 •	Add New Product (POST /api/admin/products)
 •	Update Product (PUT /api/admin /products/:id)
