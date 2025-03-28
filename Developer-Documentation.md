@@ -1,11 +1,11 @@
 # **Maryville Mart - Developer Documentation**
 
-### **Project Overview**
+## **Project Overview**
 Maryville Mart is an e-commerce web platform that allows users to browse, purchase, and manage products online. The system supports secure authentication, product management, and order processing, ensuring a seamless shopping experience. The backend handles business logic, database management, and email notifications, while the frontend provides a dynamic user interface for customer interactions.
 ________________________________________
-### **Technologies Used**
+## **Technologies Used**
 
-**Backend**
+### **Backend**
 
 •	**Node.js with Express.js** - Implements server-side logic, API endpoints, and routing.
 
@@ -15,19 +15,21 @@ ________________________________________
 
 •	**Cloudinary** - Stores product images securely in the cloud.
 
-**Frontend**
+### **Frontend**
 
 •	**HTML, CSS, JavaScript** - Powers the responsive and user-friendly interface.
 
-**Testing**
+### **Testing**
 
 •	Selenium-web-driver: Facilitates to write ui test cases to run tests in chrome browser.
 
 •	Selenium tool: Facilitates to to run test cases in chrome browser.
 
-**Development Tools**
+### **Development Tools**
 •	GitHub - Version control and code collaboration.
+
 •	Postman - API testing and debugging.
+
 •	Visual Studio Code - Recommended IDE for development.
 ________________________________________
 ### Configuration Guide
