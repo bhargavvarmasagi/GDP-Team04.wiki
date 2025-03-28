@@ -1,56 +1,57 @@
-Maryville Mart - Developer Documentation
-Project Overview
+# **Maryville Mart - Developer Documentation**
+
+### **Project Overview**
 Maryville Mart is an e-commerce web platform that allows users to browse, purchase, and manage products online. The system supports secure authentication, product management, and order processing, ensuring a seamless shopping experience. The backend handles business logic, database management, and email notifications, while the frontend provides a dynamic user interface for customer interactions.
 ________________________________________
-Technologies Used
-Backend
-•	Node.js with Express.js - Implements server-side logic, API endpoints, and routing.
-•	MySQL - Manages relational database storage for users, products, and orders.
-•	Google SMTP - Sends transactional emails such as order confirmations and user verification.
-•	Cloudinary - Stores product images securely in the cloud.
-Frontend
-•	HTML, CSS, JavaScript - Powers the responsive and user-friendly interface.
-Testing
+### **Technologies Used**
+**Backend**
+•	**Node.js with Express.js** - Implements server-side logic, API endpoints, and routing.
+•	**MySQL **- Manages relational database storage for users, products, and orders.
+•	**Google SMTP** - Sends transactional emails such as order confirmations and user verification.
+•	**Cloudinary** - Stores product images securely in the cloud.
+**Frontend**
+•	**HTML, CSS, JavaScript** - Powers the responsive and user-friendly interface.
+**Testing**
 •	Selenium-web-driver: Facilitates to write ui test cases to run tests in chrome browser.
 •	Selenium tool: Facilitates to to run test cases in chrome browser.
-Development Tools
+**Development Tools**
 •	GitHub - Version control and code collaboration.
 •	Postman - API testing and debugging.
 •	Visual Studio Code - Recommended IDE for development.
 ________________________________________
-Configuration Guide
-1. [Cloudinary](https://cloudinary.com/) Setup
+### Configuration Guide
+1. **[Cloudinary](https://cloudinary.com/) Setup**
 1.	Sign up at Cloudinary.
 2.	Retrieve API credentials from the dashboard:
-•	Cloud Name
-•	API Key
-•	API Secret
+                * Cloud Name
+                * API Key
+                * API Secret
 3.	Edit the Cloudinary Env variables in .env file
-2. Google SMTP Setup
+**2. Google SMTP Setup**
 1.	Enable App Passwords:
 o	Navigate to [Google Account Security](https://myaccount.google.com/security).
 o	Enable 2-Step Verification if not already done.
 o	Generate an App Password for email authentication.
-3. MySQL Database Setup
+**3. MySQL Database Setup**
 1.	Install MySQL from [MySQL Official Site](https://www.mysql.com/downloads/).
 2.	Create a new database:
 3.	CREATE DATABASE maryville_mart;
 4.	USE maryville_mart;
 5.	Define tables (Users, Products, Orders, etc.) as per schema.
-4. GitHub Repository Setup
+**4. GitHub Repository Setup**
 1.	Create a repository named maryville-mart on GitHub.
 2.	Clone the repository:
 3.	git clone <repository_url>
 ________________________________________
-Project Setup
-1. Backend Installation
+**Project Setup**
+**1. Backend Installation**
 1.	Install Node.js from [Node.js Official Site](https://nodejs.org/).
 2.	Set up the backend project:
 3.	mkdir maryville-mart-backend && cd maryville-mart-backend
 4.	npm init -y
 5.	Install required dependencies:
 6.	npm install express mysql nodemailer cloudinary dotenv selenium-web-driver
-2. Environment Variables Configuration
+**2. Environment Variables Configuration**
 Create a .env file in the root directory and add:
      PORT=3000
      DB_HOST= host
@@ -62,9 +63,9 @@ Create a .env file in the root directory and add:
      CLOUDINARY_CLOUD_NAME=cloud_name
      CLOUDINARY_API_KEY= api_key
      CLOUDINARY_API_SECRET= api_secret
-3. Database Initialization
+****3. Database Initialization**
 Run the SQL schema setup in MySQL to create necessary tables (Users, Products, Orders, etc.).
-4. Running the Backend Server
+**4. Running the Backend Server**
 1.	Navigate to the backend directory:
 2.	cd maryville-mart-backend
 3.	Install dependencies:
@@ -72,40 +73,40 @@ Run the SQL schema setup in MySQL to create necessary tables (Users, Products, O
 5.	Start the server:
 6.	npm run start
 •	Server runs on http://localhost:4000
-5. Testing with Jest
+**5. Testing with Jest**
 Run tests using:
 •	npm run test:ui
 ________________________________________
-Development Workflow
-1. Cloning the Repository
+### **Development Workflow**
+**1. Cloning the Repository**
 git clone <repository_url>
-2. Branching Strategy
+**2. Branching Strategy**
 •	Create feature branches for development:
 •	git checkout -b feature/<feature-name>
-3. Committing Changes
+**3. Committing Changes**
 •	Stage changes:
 •	git add .
 •	Commit changes:
 •	git commit -m "Commit message"
 •	Push to GitHub:
 •	git push origin <branch>
-4. Code Review & Merge Process
+**4. Code Review & Merge Process**
 •	Submit a Pull Request (PR) for code review.
 •	Upon approval, merge into the main branch.
 ________________________________________
-API Endpoints (For Postman)
-User Authentication
+### **API Endpoints (For Postman)**
+**User Authentication**
 •	Register User (POST /api/auth /register)
 •	Login User (POST /api/auth/login)
-Product Management
+**Product Management**
 •	Get All Products (GET /api/public/getProducts)
 •	Add New Product (POST /api/admin/products)
 •	Update Product (PUT /api/admin /products/:id)
 •	Delete Product (DELETE /api/admin /products/:id)
-Order Processing
+**Order Processing**
 •	Create Order (POST /api/public /order)
 •	Fetch Orders (GET /api/public /orders)
 ________________________________________
-Conclusion
+### **Conclusion**
 This documentation serves as a technical guide for setting up and developing the Maryville Mart e-commerce platform. It covers configuration, development workflow, API reference, and testing strategies, ensuring smooth project execution for developers. Happy coding!
 ________________________________________
