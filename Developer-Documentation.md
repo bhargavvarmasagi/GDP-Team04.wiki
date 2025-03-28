@@ -34,12 +34,12 @@ ________________________________________
 
 ### 1. **Cloudinary Setup**
 
-	 1. Sign up at [Cloudinary](https://cloudinary.com/).
-	 2. Retrieve API credentials from the dashboard:  
-                • Cloud Name  
-                • API Key  
-                • API Secret  
-	 3. Edit the Cloudinary Env variables in .env file  
+1. Sign up at [Cloudinary](https://cloudinary.com/).
+2. Retrieve API credentials from the dashboard:  
+       • Cloud Name  
+       • API Key  
+       • API Secret  
+3. Edit the Cloudinary Env variables in .env file  
 
 ### 2. **Google SMTP Setup**
 
