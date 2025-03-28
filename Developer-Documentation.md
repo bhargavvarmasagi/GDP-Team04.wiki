@@ -7,7 +7,8 @@ ________________________________________
 
 **Backend**
 •	**Node.js with Express.js** - Implements server-side logic, API endpoints, and routing.
-•	**MySQL **- Manages relational database storage for users, products, and orders.
+
+•	**MySQL**- Manages relational database storage for users, products, and orders.
 •	**Google SMTP** - Sends transactional emails such as order confirmations and user verification.
 •	**Cloudinary** - Stores product images securely in the cloud.
 **Frontend**
