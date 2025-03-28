@@ -70,15 +70,18 @@ ________________________________________
 ### **1. Backend Installation**
 
            1. Install Node.js from [Node.js Official Site](https://nodejs.org/).  
+
            2. Set up the backend project:  
-```
-       mkdir maryville-mart-backend && cd maryville-mart-backend
-        npm init -y
-```
+
+              ```
+              mkdir maryville-mart-backend && cd maryville-mart-backend
+              npm init -y
+               ```
+
          3. Install required dependencies:  
-```
+         ```
 	 npm install express mysql nodemailer cloudinary dotenv selenium-web-driver  
-```
+          ```
 
 ### **2. Environment Variables Configuration**
 
