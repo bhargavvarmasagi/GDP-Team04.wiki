@@ -33,27 +33,28 @@ ________________________________________
 ## **Configuration Guide**
 
 1. **Cloudinary Setup**
-	* Sign up at [Cloudinary](https://cloudinary.com/).
-	* Retrieve API credentials from the dashboard:  
+
+	 1. Sign up at [Cloudinary](https://cloudinary.com/).
+	 2. Retrieve API credentials from the dashboard:  
                 • Cloud Name  
                 • API Key  
                 • API Secret  
-	* Edit the Cloudinary Env variables in .env file  
+	 3. Edit the Cloudinary Env variables in .env file  
 
 2. **Google SMTP Setup**
 
-	* Enable App Passwords:  
+	1. Enable App Passwords:  
                 o Navigate to [Google Account Security](https://myaccount.google.com/security).  
                 o Enable 2-Step Verification if not already done.  
                 o Generate an App Password for email authentication.  
 
 **3. MySQL Database Setup**
 
-        * Install MySQL from [MySQL Official Site](https://www.mysql.com/downloads/).
-        * Create a new database:   
-        * CREATE DATABASE maryville_mart;  
-        * USE maryville_mart;  
-        * Define tables (Users, Products, Orders, etc.) as per schema.
+        1. Install MySQL from [MySQL Official Site](https://www.mysql.com/downloads/).
+        2. Create a new database:   
+        3. CREATE DATABASE maryville_mart;  
+        4. USE maryville_mart;  
+        5. Define tables (Users, Products, Orders, etc.) as per schema.
 
 4. GitHub Repository Setup
 1.	Create a repository named maryville-mart on GitHub.
