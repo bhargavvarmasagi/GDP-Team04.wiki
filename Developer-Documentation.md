@@ -64,16 +64,22 @@ ________________________________________
                     ```bash
 	            git clone <repository_url>
 ________________________________________
-Project Setup
-1. Backend Installation
-1.	Install Node.js from [Node.js Official Site](https://nodejs.org/).
-2.	Set up the backend project:
-3.	mkdir maryville-mart-backend && cd maryville-mart-backend
-4.	npm init -y
-5.	Install required dependencies:
-6.	npm install express mysql nodemailer cloudinary dotenv selenium-web-driver
-2. Environment Variables Configuration
+
+## **Project Setup**
+
+### **1. Backend Installation**
+
+           1. Install Node.js from [Node.js Official Site](https://nodejs.org/).
+           2. Set up the backend project:
+       mkdir maryville-mart-backend && cd maryville-mart-backend
+        npm init -y
+         3. Install required dependencies:
+	 npm install express mysql nodemailer cloudinary dotenv selenium-web-driver
+
+### **2. Environment Variables Configuration**
+
 Create a .env file in the root directory and add:
+```
      PORT=3000
      DB_HOST= host
      DB_USER= username
@@ -83,12 +89,17 @@ Create a .env file in the root directory and add:
      GOOGLE_SMTP_PASS= password
      CLOUDINARY_CLOUD_NAME=cloud_name
      CLOUDINARY_API_KEY= api_key
-     CLOUDINARY_API_SECRET= api_secret
-3. Database Initialization
+     CLOUDINARY_API_SECRET= api_secret 
+```
+
+### **3. Database Initialization**
+
 Run the SQL schema setup in MySQL to create necessary tables (Users, Products, Orders, etc.).
-4. Running the Backend Server
-1.	Navigate to the backend directory:
-2.	cd maryville-mart-backend
+
+### **4. Running the Backend Server**
+
+           1.Navigate to the backend directory:
+<pre>	cd maryville-mart-backend </pre>
 3.	Install dependencies:
 4.	npm install
 5.	Start the server:
