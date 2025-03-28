@@ -108,15 +108,21 @@ Run the SQL schema setup in MySQL to create necessary tables (Users, Products, O
 ```	cd maryville-mart-backend ```
 
 2. Install dependencies:
-``` npm install ```
+```
+ npm install
+ ```
 
 3. Start the server:
-```	npm run start  ```
+```
+npm run start 
+ ```  
  • Server runs on http://localhost:4000
 
 4. Testing with Jest  
 Run tests using:  
-``` npm run test:ui ```
+```
+ npm run test:ui 
+```
 ________________________________________
 
 ## **Development Workflow** 
@@ -129,18 +135,26 @@ git clone <repository_url>
 ### **2. Branching Strategy**
 
 Create feature branches for development:  
-``` git checkout -b feature/<feature-name> ```
+``` 
+git checkout -b feature/<feature-name>
+ ```
 
 ### **3. Committing Changes**
 
 1. Stage changes:  
-  ``` git add . ```
+  ```
+ git add .
+ ```
 
 2. Commit changes:  
-  ``` git commit -m "Commit message" ```
+  ```
+ git commit -m "Commit message" 
+```
 
 3. Push to GitHub:  
-``` git push origin <branch> ``` 
+```
+ git push origin <branch>
+ ``` 
 
 4. Code Review & Merge Process
 • Submit a Pull Request (PR) for code review.
