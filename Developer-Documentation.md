@@ -68,7 +68,7 @@ USE maryville_mart;
 2. Clone the repository:
 
  ```
-git clone <repository_url>
+git clone <https://github.com/bhargavvarmasagi/GDP-Team04.git>
 ```
 ________________________________________
 
