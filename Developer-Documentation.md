@@ -131,7 +131,7 @@ npm run start
 
  • Server runs on http://localhost:4000
 
-### **5. Testing with Selenium -web-driver** 
+### **5. Testing with Selenium-web-driver** 
 
 Run tests using:  
 ```
