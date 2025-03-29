@@ -94,7 +94,7 @@ ______________________________________________
 ### **Validate Backend Operations**
 
 • **Objective:** Ensure the backend is fully operational after deployment.  
-•** Actions:** Test all API endpoints (e.g., `/api/products`, `/api/orders`) using tools like Postman or curl. Confirm that responses are correct and database interactions (e.g., retrieving product lists, saving orders) work as intended.
+• ** Actions:** Test all API endpoints (e.g., `/api/products`, `/api/orders`) using tools like Postman or curl. Confirm that responses are correct and database interactions (e.g., retrieving product lists, saving orders) work as intended.
 
 ### **Confirm Database Connectivity**
 
