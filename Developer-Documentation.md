@@ -9,10 +9,10 @@ ______________________________________
 
 ### **Backend**
 
-•	**Node.js with Express.js -** Implements server-side logic, API endpoints, and routing.  
-•	**MySQL -** Manages relational database storage for users, products, and orders.  
-•	**Google SMTP -** Sends transactional emails such as order confirmations and user verification.  
-•	**Cloudinary -** Stores product images securely in the cloud.
+• **MySQL -** Manages relational database storage for users, products, and orders.  
+• **Google SMTP -** Sends transactional emails such as order confirmations and user verification.  
+• **Cloudinary -** Stores product images securely in the cloud.
+• **Node.js with Express.js -** Implements server-side logic, API endpoints, and routing.  
 
 ### **Frontend**
 
@@ -25,30 +25,14 @@ ______________________________________
 
 ### **Development Tools**
 
-•	**GitHub -** Version control and code collaboration.  
-•	**Postman -** API testing and debugging.  
-•	**Visual Studio Code -** Recommended IDE for development.
+•	**GitHub -** Used for version control and team collaboration, helping track code changes, manage pull requests, and resolve conflicts efficiently.    
+•	**Postman -** Used to test and debug APIs, ensuring endpoints functioned correctly by simulating requests and inspecting responses.   
+•	**Visual Studio Code -** The primary IDE for development, providing features like syntax highlighting, debugging, and seamless integration with GitHub for easy code management.
 ________________________________________
 
 ## **Configuration Guide**
 
-### 1. **Cloudinary Setup**
-
-1. Sign up at [Cloudinary](https://cloudinary.com/).
-2. Retrieve API credentials from the dashboard:  
-       • Cloud Name  
-       • API Key  
-       • API Secret  
-3. Edit the Cloudinary Env variables in .env file  
-
-### 2. **Google SMTP Setup**
-
-1.  Enable App Passwords:  
-       • Navigate to [Google Account Security](https://myaccount.google.com/security).  
-       • Enable 2-Step Verification if not already done.  
-       • Generate an App Password for email authentication.  
-
-### **3. MySQL Database Setup**
+### **1. MySQL Database Setup**
 
 1. **Install MySQL** from the [MySQL Official Site](https://www.mysql.com/).  
 2. **Create a new database:**  
@@ -57,7 +41,26 @@ ________________________________________
 CREATE DATABASE maryville_mart;
 USE maryville_mart;  
 ```
-3. Define tables (Users, Products, Orders, etc.) as per schema.  
+3. Define tables (Users, Products, Orders, etc.) as per schema.
+
+
+### 2. **Google SMTP Setup**
+
+1.  Enable App Passwords:  
+       • Navigate to [Google Account Security](https://myaccount.google.com/security).  
+       • Enable 2-Step Verification if not already done.  
+       • Generate an App Password for email authentication.  
+
+### 3. **Cloudinary Setup**
+
+1. Sign up at [Cloudinary](https://cloudinary.com/).
+2. Retrieve API credentials from the dashboard:  
+       • Cloud Name  
+       • API Key  
+       • API Secret  
+3. Edit the Cloudinary Env variables in .env file  
+
+  
 
 ### **4. GitHub Repository Setup**   
 
@@ -128,7 +131,7 @@ npm run start
 
  • Server runs on http://localhost:4000
 
-### **5. Testing with Jest** 
+### **5. Testing with Selenium -web-driver** 
 
 Run tests using:  
 ```
