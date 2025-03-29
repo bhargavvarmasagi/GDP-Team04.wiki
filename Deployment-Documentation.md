@@ -12,54 +12,43 @@ To deploy the Maryville Mart backend successfully, ensure the following are in p
 
 _________________________
 
-Deployment Steps on Vercel
+## **Deployment Steps on Vercel**
 
-Step 1: Set Up Vercel Account
+### **Step 1: Set Up Vercel Account**
 
-Create a Vercel Account:
+1.Create a Vercel Account:  
+• Go to [vercel.com](https://vercel.com/) and sign up using a GitHub account for easy repository access.
 
-Go to [vercel.com](https://vercel.com/) and sign up using a GitHub account for easy repository access.
+2.Access the Dashboard:  
+• Log in to Vercel and navigate to the main dashboard to start the deployment process.
 
-Access the Dashboard:
+### **Step 2: Connect GitHub Repository**
 
-Log in to Vercel and navigate to the main dashboard to start the deployment process.
+1.Link GitHub:  
+• In the Vercel dashboard, click Import Project and authorize Vercel to access GitHub repositories.  
 
-Step 2: Connect GitHub Repository
+2.Select Maryville Mart Repository:  
+• Choose the maryville-mart repository containing the backend code.  
 
-Link GitHub:
+### **Step 3: Configure the Project**
 
-In the Vercel dashboard, click Import Project and authorize Vercel to access GitHub repositories.
+1.Import the Project:  
+• After selecting the repository, Vercel will detect it as a Node.js project. Click Continue to proceed.
 
-Select Maryville Mart Repository:
+2.Set Project Settings:  
+• Framework Preset: Select Node.js as the preset.  
+• Root Directory: `/src ` 
+• Build Command: `npm install` to install dependencies.  
+• Start Command: `npm run app`
 
-Choose the maryville-mart repository containing the backend code.
+### **Step 4: Define Environment Variables**
 
-Step 3: Configure the Project
+1.Navigate to Environment Variables:  
+• In the project settings on Vercel, go to the Environment Variables section.
 
-Import the Project:
-
-After selecting the repository, Vercel will detect it as a Node.js project. Click Continue to proceed.
-
-Set Project Settings:
-
-Framework Preset: Select Node.js as the preset.
-
-Root Directory: /src
-
-Build Command: npm install to install dependencies.
-
-Start Command: npm run app
-
-Step 4: Define Environment Variables
-
-Navigate to Environment Variables:
-
-In the project settings on Vercel, go to the Environment Variables section.
-
-Add Necessary Variables:
-
-Input the following key-value pairs:
-
+2.Add Necessary Variables:  
+• Input the following key-value pairs:
+```
 PORT=3000
 DB_HOST=<host>
 DB_USER=<username>
@@ -70,63 +59,54 @@ GOOGLE_SMTP_PASS=<password>
 CLOUDINARY_CLOUD_NAME=<cloud_name>
 CLOUDINARY_API_KEY=<api_key>
 CLOUDINARY_API_SECRET=<api_secret>
+```
 
-Step 5: Deploy the Application
+### **Step 5: Deploy the Application**
 
-Initiate Deployment:
+1.Initiate Deployment:  
+• Click Deploy in the Vercel dashboard to start the process.
 
-Click Deploy in the Vercel dashboard to start the process.
+2.Track Deployment Status:  
+• Monitor the build logs in real-time on Vercel to confirm that dependencies are installed and the app is deployed successfully.
 
-Track Deployment Status:
+### **Step 6: Access and Customize the Domain**
 
-Monitor the build logs in real-time on Vercel to confirm that dependencies are installed and the app is deployed successfully.
+1.Get the Vercel URL:  
+• After deployment, Vercel provides a URL (e.g., `https://maryville-mart.vercel.app`). Use this to access the backend.
 
-Step 6: Access and Customize the Domain
+2.Add a Custom Domain (Optional):  
+• In the Domains tab, add a custom domain (e.g.,` www.maryvillemart.com`) and configure DNS settings as prompted by Vercel.
 
-Get the Vercel URL:
+### **Step 7: Verify and Maintain the Deployment**
 
-After deployment, Vercel provides a URL (e.g., https://maryville-mart.vercel.app). Use this to access the backend.
+1.Test the Live Application:  
+• Open the deployed URL and test key functionalities (e.g., fetching products, placing orders).
 
-Add a Custom Domain (Optional):
+2.Monitor Logs:  
+• Use Vercel’s Logs tab to view runtime logs and debug any issues.
 
-In the Domains tab, add a custom domain (e.g., www.maryvillemart.com) and configure DNS settings as prompted by Vercel.
+3.Update the App:  
+• Push changes to the GitHub repository, and Vercel will automatically redeploy the updated code.
 
-Step 7: Verify and Maintain the Deployment
+______________________________________________
+## **Testing the Deployment**
 
-Test the Live Application:
+### **Validate Backend Operations**
 
-Open the deployed URL and test key functionalities (e.g., fetching products, placing orders).
+• **Objective:** Ensure the backend is fully operational after deployment.  
+•** Actions:** Test all API endpoints (e.g., `/api/products`, `/api/orders`) using tools like Postman or curl. Confirm that responses are correct and database interactions (e.g., retrieving product lists, saving orders) work as intended.
 
-Monitor Logs:
+### **Confirm Database Connectivity**
 
-Use Vercel’s Logs tab to view runtime logs and debug any issues.
+• **Objective:** Verify the application’s connection to the production MySQL database.  
+• **Actions:** Check that the app can connect to the MySQL instance using the configured credentials. Perform Create, Read, Update, and Delete (CRUD) operations—e.g., add a test product, retrieve it, update its price, and delete it—to ensure data persistence.
 
-Update the App:
+### **Test Authentication and Authorization**
 
-Push changes to the GitHub repository, and Vercel will automatically redeploy the updated code.
+• **Objective:** Ensure security mechanisms protect user access and actions.  
+• **Actions:** Validate that user login works only with correct credentials. Test role-based access (users, admins) by attempting restricted operations (e.g., updating inventory as a customer) and confirming they are blocked for unauthorized users.
 
-Testing the Deployment
+### **Verify User Interface Functionality**
 
-Validate Backend Operations
-
-Objective: Ensure the backend is fully operational after deployment.
-
-Actions: Test all API endpoints (e.g., /api/products, /api/orders) using tools like Postman or curl. Confirm that responses are correct and database interactions (e.g., retrieving product lists, saving orders) work as intended.
-
-Confirm Database Connectivity
-
-Objective: Verify the application’s connection to the production MySQL database.
-
-Actions: Check that the app can connect to the MySQL instance using the configured credentials. Perform Create, Read, Update, and Delete (CRUD) operations—e.g., add a test product, retrieve it, update its price, and delete it—to ensure data persistence.
-
-Test Authentication and Authorization
-
-Objective: Ensure security mechanisms protect user access and actions.
-
-Actions: Validate that user login works only with correct credentials. Test role-based access (users, admins) by attempting restricted operations (e.g., updating inventory as a customer) and confirming they are blocked for unauthorized users.
-
-Verify User Interface Functionality
-
-Objective: Confirm the frontend (if deployed) interacts correctly with the backend.
-
-Actions: Load the web application in a browser, navigate through pages (e.g., product catalog, cart), and perform actions like adding items to the cart. Check for errors, responsiveness, and data consistency between the UI and backend.
+• **Objective:** Confirm the frontend (if deployed) interacts correctly with the backend.  
+• **Actions:** Load the web application in a browser, navigate through pages (e.g., product catalog, cart), and perform actions like adding items to the cart. Check for errors, responsiveness, and data consistency between the UI and backend.
