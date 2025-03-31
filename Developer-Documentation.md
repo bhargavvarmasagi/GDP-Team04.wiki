@@ -34,8 +34,8 @@ ________________________________________
 
 ### **1. MySQL Database Setup**
 
-1. **Install MySQL** from the [MySQL Official Site](https://www.mysql.com/).  
-2. **Create a new database:**  
+1. Install MySQL from the [MySQL Official Site](https://www.mysql.com/).  
+2. Create a new database:   
 
 ```
 CREATE DATABASE maryville_mart;
