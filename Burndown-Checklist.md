@@ -1,11 +1,11 @@
 ## Arrangement of Functional Requirements into Corresponding Features :
-•	User Signup, Login, and Admin Login
-•	Adding, Editing, and Deleting Products by Admin
-•	Browsing Products by category
-•	Adding Products to Wishlist
-•	Placing an Order
-•	Tracking an Order
-•	Updating Order Status
+ - User Signup, Login, and Admin Login
+ - Adding, Editing, and Deleting Products by Admin
+ - Browsing Products by category
+ - Adding Products to Wishlist
+ - Placing an Order
+ - Tracking an Order
+ - Updating Order Status
 ## Completed (Untestable)
 •	Verify that the system uses a relational database to store information about items, orders, and clients.
 •	UI can verify tracking updates, but actual GPS functionality cannot be tested.
