@@ -34,5 +34,6 @@
 ## [Test Plan Updated](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Test-Plan-Updated)
 ## [Developer Documentation](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Developer-Documentation)
 ## [Deployment Documentation](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Deployment-Documentation)
+## [Burndown Checklist](https://github.com/bhargavvarmasagi/GDP-Team04/wiki/Burndown-Checklist)
 
 
