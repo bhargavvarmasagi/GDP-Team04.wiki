@@ -37,4 +37,4 @@
 - Testing whether system sends alerts to users regarding their order status (ex: confirmed, shipped)
 - Sending shipment instructions to the delivery staff when an order is ready for pickup.
 ## Uncompleted
-- location-based services to provide appropriate delivery time forecasts depending on the user's present location.
+- Location-based services to provide appropriate delivery time forecasts depending on the user's present location.
