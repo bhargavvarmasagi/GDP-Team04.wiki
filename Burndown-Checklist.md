@@ -26,9 +26,9 @@
 ## Completed (Has tests but need more tests or fixes) 
 | Requirement | Test Case Description                                              | Test Type             | Test Case Sheet       |
 |-------------|--------------------------------------------------------------------|------------------------|------------------------|
-| FR 3.2      | Retrieving products by category and adding selected items to cart | Automated UI Testing   | Test Case F.R.3.2      |
-| FR 5.2      | Order Confirmation and Delivery Details Selection                 | Automated UI Testing   | Test Case F.R.5.2      |
-| FR 6.1      | Tracking page for orders placed by the user                       | Automated UI Testing   | Test Case F.R.6.1      |
+| FR 3.2      | Retrieving products by category and adding selected items to cart | Automated UI Testing   | [Test Case F.R.3.2 ](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%203.2.xlsx)     |
+| FR 5.2      | Order Confirmation and Delivery Details Selection                 | Automated UI Testing   | [Test Case F.R.5.2 ] (https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%205.2.xlsx)    |
+| FR 6.1      | Tracking page for orders placed by the user                       | Automated UI Testing   | [Test Case F.R.6.1 ](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%206.1.xlsx)     |
 ## Completed (Untestable)
 - Verify that the system uses a relational database to store information about items, orders, and clients.
 - UI can verify tracking updates, but actual GPS functionality cannot be tested.
