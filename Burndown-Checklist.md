@@ -9,7 +9,7 @@
 ## Completed (Completely tested and working)
 | Requirement | Test Case Description                                          | Test Type             | Test Case Sheet       |
 |-------------|----------------------------------------------------------------|------------------------|------------------------|
-| FR 1.1      | Test the Register functionality with valid user data          | Automated UI Testing   | Test Case F.R.1.1      |
+| FR 1.1      | Test the Register functionality with valid user data          | Automated UI Testing   | [Test Case F.R.1.1](https://github.com/bhargavvarmasagi/GDP-Team04/blob/main/Test%20Plans/Test%20Case%20F.R%201.1.xlsx)      |
 | FR 1.2      | Test the login functionality with valid admin data            | Automated UI Testing   | Test Case F.R.1.2      |
 | FR 1.3      | Test the login functionality with valid user details          | Automated UI Testing   | Test Case F.R.1.3      |
 | FR 1.4      | Test the Register functionality with invalid user data        | Automated UI Testing   | Test Case F.R.1.4      |
